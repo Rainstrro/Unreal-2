@@ -1345,3 +1345,1458 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.04.29-09.14.50:775][ 12]LogEOSSDK: LogEOS: SDK Config Product Update Request Successful, Time: 5.379341
 [2026.04.29-09.14.50:776][ 12]LogEOSSDK: LogEOS: SDK Config Data - Watermark: -76150346
 [2026.04.29-09.14.50:776][ 12]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5.379341, Update Interval: 338.804901
+[2026.04.29-09.15.33:423][287]LogSlate: Took 0.000473 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K)
+[2026.04.29-09.15.35:834][358]LogUObjectHash: Compacting FUObjectHashTables data took   0.40ms
+[2026.04.29-09.15.35:835][358]LogStreaming: Display: FlushAsyncLoading(399): 1 QueuedPackages, 0 AsyncPackages
+[2026.04.29-09.15.35:847][358]LogChaosDD: Creating Chaos Debug Draw Scene for world L_StartingHouse
+[2026.04.29-09.15.35:849][358]LogAssetEditorSubsystem: Opening Asset editor for World /Game/ThirdPerson/L_StartingHouse.L_StartingHouse
+[2026.04.29-09.15.35:849][358]Cmd: MAP LOAD FILE="../../../../../../Unreal/Unreal_Project/Content/ThirdPerson/L_StartingHouse.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2026.04.29-09.15.35:855][358]LogWorld: UWorld::CleanupWorld for Lvl_ThirdPerson, bSessionEnded=true, bCleanupResources=true
+[2026.04.29-09.15.35:855][358]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.04.29-09.15.35:856][358]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.15.35:856][358]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson
+[2026.04.29-09.15.35:869][358]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.04.29-09.15.35:875][358]LogUObjectHash: Compacting FUObjectHashTables data took   0.35ms
+[2026.04.29-09.15.35:876][358]LogWorld: UWorld::CleanupWorld for L_StartingHouse, bSessionEnded=true, bCleanupResources=true
+[2026.04.29-09.15.35:876][358]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.15.35:888][358]LogUObjectHash: Compacting FUObjectHashTables data took   0.30ms
+[2026.04.29-09.15.35:900][358]LogUObjectHash: Compacting FUObjectHashTables data took   0.29ms
+[2026.04.29-09.15.35:944][358]LogAudio: Display: Audio Device (ID: 1) registered with world 'L_StartingHouse'.
+[2026.04.29-09.15.35:944][358]LogChaosDD: Creating Chaos Debug Draw Scene for world L_StartingHouse
+[2026.04.29-09.15.35:952][358]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2026.04.29-09.15.35:964][358]LogUObjectHash: Compacting FUObjectHashTables data took   0.29ms
+[2026.04.29-09.15.35:966][358]Cmd: MAP CHECKDEP NOCLEARLOG
+[2026.04.29-09.15.35:966][358]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.04ms to complete.
+[2026.04.29-09.15.36:011][359]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.04.29-09.15.36:108][360]LogPSOHitching: Encountered 200 PSO creation hitches so far (54 graphics, 146 compute). 0 of them were precached.
+[2026.04.29-09.15.37:614][402]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.04.29-09.15.37:619][402]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.04.29-09.15.37:623][402]LogOnline: OSS: Created online subsystem instance for: NULL
+[2026.04.29-09.15.37:623][402]LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for type [NULL]
+[2026.04.29-09.15.37:623][402]LogPlayLevel: Creating play world package: /Game/ThirdPerson/UEDPIE_0_L_StartingHouse
+[2026.04.29-09.15.37:624][402]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001808s)
+[2026.04.29-09.15.37:624][402]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/L_StartingHouse.L_StartingHouse to /Game/ThirdPerson/UEDPIE_0_L_StartingHouse.L_StartingHouse (0.001846s)
+[2026.04.29-09.15.37:636][402]LogUObjectHash: Compacting FUObjectHashTables data took   0.30ms
+[2026.04.29-09.15.37:637][402]LogChaosDD: Creating Chaos Debug Draw Scene for world L_StartingHouse
+[2026.04.29-09.15.37:638][402]LogPlayLevel: PIE: World Init took: (0.001109s)
+[2026.04.29-09.15.37:639][402]LogAudio: Display: Creating Audio Device:                 Id: 2, Scope: Unique, Realtime: True
+[2026.04.29-09.15.37:639][402]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.04.29-09.15.37:639][402]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.04.29-09.15.37:639][402]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.04.29-09.15.37:639][402]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.04.29-09.15.37:639][402]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.04.29-09.15.37:639][402]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.04.29-09.15.37:639][402]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.04.29-09.15.37:639][402]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.04.29-09.15.37:639][402]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.04.29-09.15.37:639][402]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.04.29-09.15.37:639][402]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.04.29-09.15.37:640][402]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.04.29-09.15.37:652][402]LogAudioMixer: Display: Using Audio Hardware Device PL2492Q (NVIDIA High Definition Audio)
+[2026.04.29-09.15.37:653][402]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.04.29-09.15.37:653][402]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.04.29-09.15.37:653][402]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.04.29-09.15.37:653][402]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=2
+[2026.04.29-09.15.37:653][402]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=2
+[2026.04.29-09.15.37:655][402]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=2
+[2026.04.29-09.15.37:655][402]LogInit: FAudioDevice initialized with ID 2.
+[2026.04.29-09.15.37:655][402]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=2
+[2026.04.29-09.15.37:655][402]LogAudio: Display: Audio Device (ID: 2) registered with world 'L_StartingHouse'.
+[2026.04.29-09.15.37:655][402]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 2
+[2026.04.29-09.15.37:658][402]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.04.29-09.15.37:660][402]LogWorld: Bringing World /Game/ThirdPerson/UEDPIE_0_L_StartingHouse.L_StartingHouse up for play (max tick rate 0) at 2026.04.29-10.15.37
+[2026.04.29-09.15.37:660][402]LogWorld: Bringing up level for play took: 0.000975
+[2026.04.29-09.15.37:661][402]LogOnline: OSS: Created online subsystem instance for: :Context_1
+[2026.04.29-09.15.37:677][402]PIE: Server logged in
+[2026.04.29-09.15.37:678][402]PIE: Play in editor total start time 0.061 seconds.
+[2026.04.29-09.15.37:724][403]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.04.29-09.15.53:556][877]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.04.29-09.15.53:556][877]LogWorld: BeginTearingDown for /Game/ThirdPerson/UEDPIE_0_L_StartingHouse
+[2026.04.29-09.15.53:556][877]LogWorld: UWorld::CleanupWorld for L_StartingHouse, bSessionEnded=true, bCleanupResources=true
+[2026.04.29-09.15.53:557][877]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.15.53:559][877]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.04.29-09.15.53:561][877]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.15.53:574][877]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.04.29-09.15.53:574][877]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 2
+[2026.04.29-09.15.53:574][877]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=2, StreamState=4
+[2026.04.29-09.15.53:576][877]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=2, StreamState=2
+[2026.04.29-09.15.53:578][877]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.04.29-09.15.53:580][877]LogUObjectHash: Compacting FUObjectHashTables data took   0.33ms
+[2026.04.29-09.15.53:684][880]LogPlayLevel: Display: Destroying online subsystem :Context_1
+[2026.04.29-09.16.01:198][105]LogAssetEditorSubsystem: Opening Asset editor for InputMappingContext /Game/Input/IMC_Default.IMC_Default
+[2026.04.29-09.16.20:886][687]LogSlate: Window 'IMC_Default' being destroyed
+[2026.04.29-09.16.20:893][687]LogSlate: Window 'IMC_Default' being destroyed
+[2026.04.29-09.16.29:870][954]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_0
+[2026.04.29-09.16.30:072][958]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_1
+[2026.04.29-09.16.30:131][959]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_2
+[2026.04.29-09.16.30:199][960]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_3
+[2026.04.29-09.16.33:303][ 53]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter
+[2026.04.29-09.16.33:303][ 53]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_4
+[2026.04.29-09.16.33:363][ 53]LogStreaming: Display: FlushAsyncLoading(401): 1 QueuedPackages, 0 AsyncPackages
+[2026.04.29-09.16.33:934][ 53]LogDerivedDataCache: C:/Users/443042/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.000 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
+[2026.04.29-09.16.34:703][ 53]LogStaticMesh: Display: Building static mesh PhAT_FloorBox (Required Memory Estimate: 0.024887 MB)...
+[2026.04.29-09.16.34:703][ 53]LogStaticMesh: Built static mesh [0.00s] /Engine/EditorMeshes/PhAT_FloorBox.PhAT_FloorBox
+[2026.04.29-09.16.35:019][ 53]LogSlate: Took 0.005310 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' (158K)
+[2026.04.29-09.16.35:248][ 54]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_5
+[2026.04.29-09.16.35:362][ 56]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_6
+[2026.04.29-09.17.03:631][870]LogUObjectHash: Compacting FUObjectHashTables data took   0.90ms
+[2026.04.29-09.17.04:311][888]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.04.29-09.17.04:343][888]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter] ([2] browsable assets)...
+[2026.04.29-09.17.04:377][888]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter]
+[2026.04.29-09.17.04:377][888]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter]
+[2026.04.29-09.17.04:377][888]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter" FILE="../../../../../../Unreal/Unreal_Project/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset" SILENT=true
+[2026.04.29-09.17.04:397][888]LogSavePackage: Moving output files for package: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter
+[2026.04.29-09.17.04:397][888]LogSavePackage: Moving '../../../../../../Unreal/Unreal_Project/Saved/BP_ThirdPersonCharacterB483E592444F90306220E0B7C74A41A0.tmp' to '../../../../../../Unreal/Unreal_Project/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset'
+[2026.04.29-09.17.04:405][888]LogFileHelpers: InternalPromptForCheckoutAndSave took 93.762 ms
+[2026.04.29-09.17.04:430][888]LogContentValidation: Display: Starting to validate 1 assets
+[2026.04.29-09.17.04:430][888]LogContentValidation: Enabled validators:
+[2026.04.29-09.17.04:431][888]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.04.29-09.17.04:431][888]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.04.29-09.17.04:431][888]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.04.29-09.17.04:431][888]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.04.29-09.17.04:431][888]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.04.29-09.17.04:431][888]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.04.29-09.17.04:431][888]AssetCheck: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter Validating asset
+[2026.04.29-09.17.04:445][888]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Unreal/Unreal_Project/Saved/SourceControl/UncontrolledChangelists.json
+[2026.04.29-09.17.05:178][911]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.04.29-09.17.05:181][911]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.04.29-09.17.05:181][911]LogPlayLevel: Creating play world package: /Game/ThirdPerson/UEDPIE_0_L_StartingHouse
+[2026.04.29-09.17.05:184][911]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001971s)
+[2026.04.29-09.17.05:184][911]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/L_StartingHouse.L_StartingHouse to /Game/ThirdPerson/UEDPIE_0_L_StartingHouse.L_StartingHouse (0.001997s)
+[2026.04.29-09.17.05:201][911]LogUObjectHash: Compacting FUObjectHashTables data took   0.67ms
+[2026.04.29-09.17.05:202][911]LogChaosDD: Creating Chaos Debug Draw Scene for world L_StartingHouse
+[2026.04.29-09.17.05:204][911]LogPlayLevel: PIE: World Init took: (0.001257s)
+[2026.04.29-09.17.05:204][911]LogAudio: Display: Creating Audio Device:                 Id: 3, Scope: Unique, Realtime: True
+[2026.04.29-09.17.05:204][911]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.04.29-09.17.05:204][911]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.04.29-09.17.05:204][911]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.04.29-09.17.05:204][911]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.04.29-09.17.05:204][911]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.04.29-09.17.05:204][911]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.04.29-09.17.05:204][911]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.04.29-09.17.05:204][911]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.04.29-09.17.05:204][911]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.04.29-09.17.05:204][911]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.04.29-09.17.05:204][911]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.04.29-09.17.05:206][911]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.04.29-09.17.05:218][911]LogAudioMixer: Display: Using Audio Hardware Device PL2492Q (NVIDIA High Definition Audio)
+[2026.04.29-09.17.05:218][911]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.04.29-09.17.05:218][911]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.04.29-09.17.05:218][911]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.04.29-09.17.05:219][911]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=3
+[2026.04.29-09.17.05:219][911]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=3
+[2026.04.29-09.17.05:221][911]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=3
+[2026.04.29-09.17.05:221][911]LogInit: FAudioDevice initialized with ID 3.
+[2026.04.29-09.17.05:221][911]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=3
+[2026.04.29-09.17.05:221][911]LogAudio: Display: Audio Device (ID: 3) registered with world 'L_StartingHouse'.
+[2026.04.29-09.17.05:221][911]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 3
+[2026.04.29-09.17.05:224][911]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.04.29-09.17.05:225][911]LogWorld: Bringing World /Game/ThirdPerson/UEDPIE_0_L_StartingHouse.L_StartingHouse up for play (max tick rate 0) at 2026.04.29-10.17.05
+[2026.04.29-09.17.05:225][911]LogWorld: Bringing up level for play took: 0.000815
+[2026.04.29-09.17.05:226][911]LogOnline: OSS: Created online subsystem instance for: :Context_9
+[2026.04.29-09.17.05:229][911]PIE: Server logged in
+[2026.04.29-09.17.05:231][911]PIE: Play in editor total start time 0.05 seconds.
+[2026.04.29-09.17.05:268][912]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.04.29-09.17.19:764][346]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.04.29-09.17.19:764][346]LogWorld: BeginTearingDown for /Game/ThirdPerson/UEDPIE_0_L_StartingHouse
+[2026.04.29-09.17.19:765][346]LogWorld: UWorld::CleanupWorld for L_StartingHouse, bSessionEnded=true, bCleanupResources=true
+[2026.04.29-09.17.19:765][346]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.17.19:766][346]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.04.29-09.17.19:770][346]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.17.19:788][346]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.04.29-09.17.19:788][346]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 3
+[2026.04.29-09.17.19:788][346]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=3, StreamState=4
+[2026.04.29-09.17.19:790][346]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=3, StreamState=2
+[2026.04.29-09.17.19:793][346]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.04.29-09.17.19:795][346]LogUObjectHash: Compacting FUObjectHashTables data took   0.73ms
+[2026.04.29-09.17.19:902][349]LogPlayLevel: Display: Destroying online subsystem :Context_9
+[2026.04.29-09.17.29:300][630]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.04.29-09.17.29:304][630]LogPlayLevel: [PlayLevel] Compiling BP_ThirdPersonCharacter before play...
+[2026.04.29-09.17.29:404][630]LogUObjectHash: Compacting FUObjectHashTables data took   0.76ms
+[2026.04.29-09.17.29:405][630]LogPlayLevel: PlayLevel: Blueprint regeneration took 101 ms (1 blueprints)
+[2026.04.29-09.17.29:405][630]LogPlayLevel: Creating play world package: /Game/ThirdPerson/UEDPIE_0_L_StartingHouse
+[2026.04.29-09.17.29:407][630]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001784s)
+[2026.04.29-09.17.29:407][630]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/L_StartingHouse.L_StartingHouse to /Game/ThirdPerson/UEDPIE_0_L_StartingHouse.L_StartingHouse (0.001811s)
+[2026.04.29-09.17.29:423][630]LogUObjectHash: Compacting FUObjectHashTables data took   0.73ms
+[2026.04.29-09.17.29:424][630]LogChaosDD: Creating Chaos Debug Draw Scene for world L_StartingHouse
+[2026.04.29-09.17.29:425][630]LogPlayLevel: PIE: World Init took: (0.001211s)
+[2026.04.29-09.17.29:426][630]LogAudio: Display: Creating Audio Device:                 Id: 4, Scope: Unique, Realtime: True
+[2026.04.29-09.17.29:426][630]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.04.29-09.17.29:426][630]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.04.29-09.17.29:426][630]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.04.29-09.17.29:426][630]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.04.29-09.17.29:426][630]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.04.29-09.17.29:426][630]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.04.29-09.17.29:426][630]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.04.29-09.17.29:426][630]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.04.29-09.17.29:426][630]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.04.29-09.17.29:426][630]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.04.29-09.17.29:426][630]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.04.29-09.17.29:427][630]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.04.29-09.17.29:438][630]LogAudioMixer: Display: Using Audio Hardware Device PL2492Q (NVIDIA High Definition Audio)
+[2026.04.29-09.17.29:438][630]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.04.29-09.17.29:438][630]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.04.29-09.17.29:438][630]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.04.29-09.17.29:440][630]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=4
+[2026.04.29-09.17.29:440][630]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=4
+[2026.04.29-09.17.29:441][630]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=4
+[2026.04.29-09.17.29:441][630]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=4
+[2026.04.29-09.17.29:441][630]LogInit: FAudioDevice initialized with ID 4.
+[2026.04.29-09.17.29:441][630]LogAudio: Display: Audio Device (ID: 4) registered with world 'L_StartingHouse'.
+[2026.04.29-09.17.29:441][630]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 4
+[2026.04.29-09.17.29:443][630]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.04.29-09.17.29:444][630]LogWorld: Bringing World /Game/ThirdPerson/UEDPIE_0_L_StartingHouse.L_StartingHouse up for play (max tick rate 0) at 2026.04.29-10.17.29
+[2026.04.29-09.17.29:445][630]LogWorld: Bringing up level for play took: 0.000818
+[2026.04.29-09.17.29:446][630]LogOnline: OSS: Created online subsystem instance for: :Context_10
+[2026.04.29-09.17.29:449][630]PIE: Server logged in
+[2026.04.29-09.17.29:451][630]PIE: Play in editor total start time 0.148 seconds.
+[2026.04.29-09.17.29:489][630]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.04.29-09.17.48:889][210]LogShaderCompilers: Display: ================================================
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Total job queries 406, among them cache hits 50 (12.32%), DDC hits 265 (65.27%), Duplicates 77 (18.97%)
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Tracking 279 distinct input hashes that result in 172 distinct outputs (61.65%)
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: RAM used: 1.56 MiB of 6.40 GiB budget. Usage: 0.02%
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Shaders Compiled: 14
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Jobs assigned 14, completed 14 (100%)
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Average time worker was idle: 23.03 s
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Time job spent in pending queue: average 0.03 s, longest 0.05 s
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Job execution time: average 1.56 s, max 2.11 s
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Job life time (pending + execution): average 1.59 s, max 2.15
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Shader code size: total 212.605 KiB, numShaders 14, average 15.186 KiB, min 4.328 KiB, max 20.277 KiB
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 2.91 s
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  0.18%
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Jobs were issued in 14 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Average processing rate: 4.81 jobs/sec
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Total thread time: 11.424 s
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Total thread preprocess time: 5.144 s
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Percentage time preprocessing: 45.03%
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Effective parallelization: 3.92 (times faster than compiling all shaders on one thread). Compare with number of workers: 16 - 0.245191
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy (compiled    4 times, average 1.16 sec, max 1.19 sec, min 1.13 sec)
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    4 times, average 0.95 sec, max 1.11 sec, min 0.83 sec)
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled    4 times, average 0.67 sec, max 0.69 sec, min 0.65 sec)
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy (compiled    1 times, average 0.22 sec, max 0.22 sec, min 0.22 sec)
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display:                                             FDeferredDecalPS (compiled    1 times, average 0.08 sec, max 0.08 sec, min 0.08 sec)
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy - 40.55% of total time (compiled    4 times, average 1.16 sec, max 1.19 sec, min 1.13 sec)
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display:                                                 FLumenCardCS - 33.12% of total time (compiled    4 times, average 0.95 sec, max 1.11 sec, min 0.83 sec)
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 23.63% of total time (compiled    4 times, average 0.67 sec, max 0.69 sec, min 0.65 sec)
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 1.96% of total time (compiled    1 times, average 0.22 sec, max 0.22 sec, min 0.22 sec)
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display:                                             FDeferredDecalPS - 0.74% of total time (compiled    1 times, average 0.08 sec, max 0.08 sec, min 0.08 sec)
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: === Material stats ===
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Materials Translated:    153
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Material Total Translate Time: 0.11 s
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Material Translation Only: 0.03 s (29%)
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (1%)
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: Material Cache Hits: 19 (12%)
+[2026.04.29-09.17.48:890][210]LogShaderCompilers: Display: ================================================
+[2026.04.29-09.17.59:858][539]LogLongPackageNames: Warning: Can't Find URL: None: . Invalidating and reverting to Default URL.
+[2026.04.29-09.17.59:891][540]LogLongPackageNames: Warning: Can't Find URL: None: . Invalidating and reverting to Default URL.
+[2026.04.29-09.17.59:891][540]LogGlobalStatus: UEngine::Browse Started Browse: "/Game/ThirdPerson/Lvl_ThirdPerson"
+[2026.04.29-09.17.59:891][540]LogNet: Browse: /Game/ThirdPerson/Lvl_ThirdPerson
+[2026.04.29-09.17.59:891][540]LogGlobalStatus: Warning: UEngine::BroadcastTravelFailure Travel failed, type: ETravelFailure::InvalidURL, reason: "Invalid URL: /Game/ThirdPerson/Lvl_ThirdPerson"
+[2026.04.29-09.17.59:891][540]LogNet: Warning: Travel Failure: [InvalidURL]: Invalid URL: /Game/ThirdPerson/Lvl_ThirdPerson
+[2026.04.29-09.17.59:891][540]LogNet: TravelFailure: InvalidURL, Reason for Failure: 'Invalid URL: /Game/ThirdPerson/Lvl_ThirdPerson'
+[2026.04.29-09.17.59:891][540]LogGlobalStatus: Warning: UEngine::BroadcastTravelFailure Travel failed, type: ETravelFailure::ClientTravelFailure, reason: "Invalid URL: /Game/ThirdPerson/Lvl_ThirdPerson"
+[2026.04.29-09.17.59:891][540]LogNet: Warning: Travel Failure: [ClientTravelFailure]: Invalid URL: /Game/ThirdPerson/Lvl_ThirdPerson
+[2026.04.29-09.17.59:891][540]LogNet: TravelFailure: ClientTravelFailure, Reason for Failure: 'Invalid URL: /Game/ThirdPerson/Lvl_ThirdPerson'
+[2026.04.29-09.17.59:924][541]LogGlobalStatus: UEngine::Browse Started Browse: "/Game/ThirdPerson/Lvl_ThirdPerson?closed"
+[2026.04.29-09.17.59:924][541]LogNet: Browse: /Game/ThirdPerson/Lvl_ThirdPerson?closed
+[2026.04.29-09.17.59:924][541]LogNet: Connection failed; returning to Entry
+[2026.04.29-09.17.59:924][541]LogLoad: LoadMap: /Game/ThirdPerson/Lvl_ThirdPerson?closed
+[2026.04.29-09.17.59:924][541]LogWorld: BeginTearingDown for /Game/ThirdPerson/UEDPIE_0_L_StartingHouse
+[2026.04.29-09.17.59:925][541]LogWorld: UWorld::CleanupWorld for L_StartingHouse, bSessionEnded=true, bCleanupResources=true
+[2026.04.29-09.17.59:925][541]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.17.59:944][541]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.04.29-09.17.59:945][541]LogUObjectHash: Compacting FUObjectHashTables data took   0.70ms
+[2026.04.29-09.17.59:948][541]LogStreaming: Display: FlushAsyncLoading(598): 1 QueuedPackages, 0 AsyncPackages
+[2026.04.29-09.17.59:964][541]LogAudio: Display: Audio Device (ID: 4) registered with world 'Lvl_ThirdPerson'.
+[2026.04.29-09.17.59:964][541]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_ThirdPerson
+[2026.04.29-09.17.59:965][541]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_ThirdPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.04.29-09.17.59:965][541]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.04.29-09.17.59:965][541]LogWorldPartition: UWorldPartition::Initialize : World = /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 1, IsCooking = 0
+[2026.04.29-09.17.59:965][541]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.04.29-09.17.59:967][541]LogWorldPartition: Display: GenerateStreaming for 'Lvl_ThirdPerson' started...
+[2026.04.29-09.18.00:231][541]LogWorldPartition: Display: GenerateStreaming for 'Lvl_ThirdPerson' took 264.557 ms
+[2026.04.29-09.18.00:235][541]LogWorldPartition: Display: WorldPartition initialize took 270.386 ms (total: 404.811 ms)
+[2026.04.29-09.18.00:235][541]LogPlayLevel: PIE: World Init took: (0.271736s)
+[2026.04.29-09.18.00:235][541]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.04.29-09.18.00:249][541]LogWorld: Bringing World /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson up for play (max tick rate 0) at 2026.04.29-10.18.00
+[2026.04.29-09.18.00:249][541]LogWorld: Bringing up level for play took: 0.010226
+[2026.04.29-09.18.00:253][541]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.00:254][541]LogLoad: Took 0.329978 seconds to LoadMap(/Game/ThirdPerson/Lvl_ThirdPerson)
+[2026.04.29-09.18.00:254][541]LogGlobalStatus: UEngine::LoadMap Load map complete /Game/ThirdPerson/Lvl_ThirdPerson
+[2026.04.29-09.18.00:278][541]LogUObjectHash: Compacting FUObjectHashTables data took   0.68ms
+[2026.04.29-09.18.00:291][541]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.04.29-09.18.00:365][544]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.00:465][547]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.00:565][550]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.00:665][553]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.00:766][556]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.00:865][559]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.00:966][562]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.01:065][565]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.01:166][568]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.01:266][571]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.01:365][574]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.01:466][577]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.01:565][580]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.01:665][583]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.01:766][586]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.01:865][589]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.01:965][592]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.02:065][595]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.02:166][598]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.02:265][601]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.02:366][604]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.02:465][607]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.02:566][610]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.02:666][613]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.02:766][616]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.02:865][619]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.02:965][622]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.03:066][625]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.03:166][628]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.03:265][631]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.03:365][634]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.03:466][637]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.03:565][640]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.03:665][643]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.03:765][646]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.03:865][649]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.03:966][652]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.04:065][655]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.04:165][658]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.04:266][661]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.04:366][664]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.04:464][667]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.04:565][670]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.04:666][673]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.04:765][676]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.04:866][679]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.04:966][682]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.05:065][685]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.05:166][688]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.05:265][691]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.05:365][694]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.05:465][697]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.05:566][700]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.05:666][703]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.05:766][706]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.05:865][709]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.05:966][712]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.06:066][715]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.06:165][718]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.06:266][721]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.06:366][724]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.06:465][727]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.06:566][730]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.06:665][733]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.06:766][736]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.06:866][739]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.06:996][742]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.07:073][745]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.07:173][748]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.07:273][751]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.07:373][754]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.07:473][757]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.07:573][760]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.07:673][763]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.07:773][766]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.07:873][769]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.07:973][772]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.08:073][775]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.08:173][778]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.08:273][781]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.08:373][784]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.08:473][787]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.08:573][790]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.08:674][793]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.08:773][796]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.08:873][799]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.08:973][802]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.09:073][805]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.09:173][808]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.09:273][811]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.09:373][814]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.09:473][817]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.09:573][820]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.09:672][823]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.09:773][826]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.09:873][829]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.09:972][832]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.10:073][835]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.10:173][838]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.10:273][841]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.10:373][844]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.10:473][847]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.10:574][850]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.10:673][853]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.10:773][856]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.10:872][859]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.10:973][862]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.11:073][865]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.11:173][868]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.11:273][871]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.11:373][874]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.11:473][877]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.11:573][880]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.11:673][883]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.11:773][886]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.11:873][889]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.11:973][892]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.12:073][895]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.12:173][898]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.12:273][901]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.12:373][904]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.12:473][907]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.12:573][910]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.12:673][913]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.12:773][916]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.12:873][919]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.12:973][922]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.13:073][925]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.13:173][928]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.13:273][931]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.13:373][934]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.13:473][937]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.13:573][940]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.13:671][943]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.13:773][946]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.13:873][949]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.13:972][952]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.14:073][955]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.14:173][958]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.14:273][961]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.14:373][964]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.14:473][967]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.14:573][970]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.14:673][973]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.14:773][976]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.14:873][979]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.14:973][982]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.15:073][985]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.15:173][988]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.15:273][991]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.15:373][994]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.15:473][997]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.15:573][  0]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.15:673][  3]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.15:773][  6]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.15:873][  9]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.15:973][ 12]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.16:073][ 15]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.16:173][ 18]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.16:273][ 21]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.16:373][ 24]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.16:473][ 27]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.16:573][ 30]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.16:673][ 33]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.16:773][ 36]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.16:873][ 39]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.16:973][ 42]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.17:073][ 45]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.17:173][ 48]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.17:273][ 51]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.17:373][ 54]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.17:473][ 57]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.17:573][ 60]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.17:673][ 63]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.17:773][ 66]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.17:873][ 69]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.17:972][ 72]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.18:073][ 75]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.18:173][ 78]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.18:273][ 81]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.18:372][ 84]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.18:472][ 87]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.18:572][ 90]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.18:673][ 93]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.18:772][ 96]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.18:872][ 99]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.18:973][102]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.19:073][105]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.19:173][108]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.19:272][111]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.19:373][114]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.19:473][117]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.19:573][120]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.19:673][123]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.19:773][126]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.19:873][129]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.19:973][132]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.20:073][135]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.20:173][138]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.20:273][141]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.20:373][144]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.20:472][147]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.20:573][150]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.20:673][153]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.20:773][156]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.20:872][159]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.20:973][162]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.21:073][165]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.21:172][168]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.21:273][171]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.21:373][174]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.21:472][177]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.21:573][180]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.21:673][183]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.21:773][186]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.21:873][189]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.21:972][192]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.22:073][195]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.22:172][198]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.22:273][201]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.22:373][204]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.22:473][207]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.22:572][210]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.22:672][213]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.22:772][216]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.22:873][219]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.22:973][222]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.23:073][225]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.23:173][228]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.23:272][231]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.23:372][234]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.23:472][237]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.23:573][240]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.23:672][243]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.23:772][246]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.23:872][249]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.18.23:904][249]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.04.29-09.18.23:904][249]LogWorld: BeginTearingDown for /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson
+[2026.04.29-09.18.23:904][249]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.04.29-09.18.23:905][249]LogWorld: UWorld::CleanupWorld for Lvl_ThirdPerson, bSessionEnded=true, bCleanupResources=true
+[2026.04.29-09.18.23:907][249]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.18.23:907][249]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson
+[2026.04.29-09.18.23:910][249]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.04.29-09.18.23:912][249]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.18.23:930][249]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.04.29-09.18.23:930][249]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 4
+[2026.04.29-09.18.23:930][249]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4, StreamState=4
+[2026.04.29-09.18.23:931][249]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=4, StreamState=2
+[2026.04.29-09.18.23:939][249]LogUObjectHash: Compacting FUObjectHashTables data took   0.77ms
+[2026.04.29-09.18.24:040][252]LogPlayLevel: Display: Destroying online subsystem :Context_10
+[2026.04.29-09.18.28:685][388]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_7
+[2026.04.29-09.18.29:261][404]Cmd: CAMERA ALIGN ACTIVEVIEWPORTONLY
+[2026.04.29-09.18.53:223][118]LogStreaming: Display: FlushAsyncLoading(663): 1 QueuedPackages, 0 AsyncPackages
+[2026.04.29-09.18.53:226][118]LogStaticMesh: Display: Building static mesh castle_rim_for_fountain (Required Memory Estimate: 0.160124 MB)...
+[2026.04.29-09.18.53:226][118]LogStaticMesh: Adjacency [0.00s], tris: 93, UVs 1
+[2026.04.29-09.18.53:226][118]LogStaticMesh: Clustering [0.00s]. Ratio: 1.000000
+[2026.04.29-09.18.53:227][118]LogStaticMesh: Leaves [0.00s]
+[2026.04.29-09.18.53:227][118]LogStaticMesh: Reduce [0.00s]
+[2026.04.29-09.18.53:227][118]LogStaticMesh: Fallback [0.00s], num tris: 93
+[2026.04.29-09.18.53:227][118]LogStaticMesh: Fallback [0.00s], num tris: 93
+[2026.04.29-09.18.53:227][118]LogTexture: Display: Building textures: /Game/Models/fountain/rim_colour.rim_colour (TFO_AutoDXT, 1024x1024 x1x1x1) (Required Memory Estimate: 122.708323 MB), EncodeSpeed: Fast
+[2026.04.29-09.18.53:227][118]LogStaticMesh: ConstrainClusters:
+[2026.04.29-09.18.53:227][118]LogStaticMesh:   Input: 1 Clusters, 93 Triangles and 156 Vertices
+[2026.04.29-09.18.53:227][118]LogStaticMesh:   Output without splits: 1 Clusters, 93 Triangles and 156 Vertices
+[2026.04.29-09.18.53:227][118]LogStaticMesh:   Output with splits: 1 Clusters, 93 Triangles and 156 Vertices
+[2026.04.29-09.18.53:227][118]LogStaticMesh: Material Stats - Unique Materials: 1, Fast Path Clusters: 1, Slow Path Clusters: 0, 1 Material: 1, 2 Materials: 0, 3 Materials: 0, At Least 4 Materials: 0
+[2026.04.29-09.18.53:227][118]LogStaticMesh: WritePages:
+[2026.04.29-09.18.53:227][118]LogStaticMesh:   Root: GPU size: 2092 bytes. 1 Pages. 2092.000 bytes per page (6.384% utilization).
+[2026.04.29-09.18.53:227][118]LogStaticMesh:   Streaming: 0 bytes.
+[2026.04.29-09.18.53:227][118]LogStaticMesh:   Page data disk size: 2192 bytes. Fixup data size: 24 bytes.
+[2026.04.29-09.18.53:227][118]LogStaticMesh:   Total GPU size: 2092 bytes, Total disk size: 2216 bytes.
+[2026.04.29-09.18.53:227][118]LogStaticMesh: Encode [0.00s]
+[2026.04.29-09.18.53:227][118]LogStaticMesh: NaniteBuild [0.00s]
+[2026.04.29-09.18.53:231][118]LogStaticMesh: Built static mesh [0.01s] /Game/Models/fountain/castle_rim_for_fountain.castle_rim_for_fountain
+[2026.04.29-09.18.58:765][118]LogSlate: Window 'FBX Export Options' being destroyed
+[2026.04.29-09.18.58:828][118]LogFbx: FBX version number for this version of the FBX SDK is 7.7.0
+
+
+[2026.04.29-09.20.29:582][833]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 344.219299
+[2026.04.29-09.20.29:782][839]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.04.29-09.20.29:782][839]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 344.386780, Update Interval: 349.679871
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: ================================================
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Total job queries 449, among them cache hits 76 (16.93%), DDC hits 275 (61.25%), Duplicates 77 (17.15%)
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Tracking 296 distinct input hashes that result in 185 distinct outputs (62.50%)
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: RAM used: 1.64 MiB of 6.40 GiB budget. Usage: 0.02%
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Shaders Compiled: 21
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Jobs assigned 21, completed 21 (100%)
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Average time worker was idle: 51.79 s
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Time job spent in pending queue: average 0.05 s, longest 0.10 s
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Job execution time: average 1.13 s, max 2.11 s
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Job life time (pending + execution): average 1.18 s, max 2.15
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Shader code size: total 256.625 KiB, numShaders 21, average 12.22 KiB, min 4.027 KiB, max 20.277 KiB
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 4.37 s
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  0.18%
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Jobs were issued in 21 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Average processing rate: 4.81 jobs/sec
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Total thread time: 12.694 s
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Total thread preprocess time: 5.486 s
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Percentage time preprocessing: 43.22%
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Effective parallelization: 2.91 (times faster than compiling all shaders on one thread). Compare with number of workers: 16 - 0.181601
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy (compiled    4 times, average 1.16 sec, max 1.19 sec, min 1.13 sec)
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    4 times, average 0.95 sec, max 1.11 sec, min 0.83 sec)
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled    4 times, average 0.67 sec, max 0.69 sec, min 0.65 sec)
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy (compiled    4 times, average 0.22 sec, max 0.22 sec, min 0.21 sec)
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display:                                                FMeshDecalsPS (compiled    1 times, average 0.16 sec, max 0.16 sec, min 0.16 sec)
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy - 36.50% of total time (compiled    4 times, average 1.16 sec, max 1.19 sec, min 1.13 sec)
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display:                                                 FLumenCardCS - 29.81% of total time (compiled    4 times, average 0.95 sec, max 1.11 sec, min 0.83 sec)
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 21.26% of total time (compiled    4 times, average 0.67 sec, max 0.69 sec, min 0.65 sec)
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 6.87% of total time (compiled    4 times, average 0.22 sec, max 0.22 sec, min 0.21 sec)
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display:                                                 FLumenCardPS - 3.60% of total time (compiled    3 times, average 0.15 sec, max 0.16 sec, min 0.15 sec)
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: === Material stats ===
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Materials Translated:    154
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Material Total Translate Time: 0.11 s
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Material Translation Only: 0.03 s (29%)
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (1%)
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: Material Cache Hits: 19 (12%)
+[2026.04.29-09.20.48:895][412]LogShaderCompilers: Display: ================================================
+[2026.04.29-09.22.00:889][566]LogStreaming: Display: FlushAsyncLoading(664): 1 QueuedPackages, 0 AsyncPackages
+[2026.04.29-09.22.20:616][566]LogInterchangeEngine: Display: Interchange start importing source [C:/Users/443042/OneDrive - Leeds Arts University/403 UNREAL/403 stuff/Assets/Character/Animation/character_walk.fbx]
+[2026.04.29-09.22.23:747][566]LogSlate: Window 'Import Content' being destroyed
+[2026.04.29-09.22.23:768][566]LogInterchangeEngine: [Pending] Importing
+[2026.04.29-09.22.23:831][567]LogStreaming: Display: FlushAsyncLoading(697): 1 QueuedPackages, 0 AsyncPackages
+[2026.04.29-09.22.23:866][568]LogStreaming: Display: FlushAsyncLoading(699): 1 QueuedPackages, 0 AsyncPackages
+[2026.04.29-09.22.23:913][569]LogStreaming: Display: FlushAsyncLoading(700): 1 QueuedPackages, 0 AsyncPackages
+[2026.04.29-09.22.23:946][570]LogAnimationCompression: Display: Building compressed animation data for AnimSequence /Game/Characters/character_walk_Anim.character_walk_Anim (Required Memory Estimate: 0.28 MB)
+[2026.04.29-09.22.23:948][570]LogAnimationCompression: Display: Storing compressed animation data for /Game/Characters/character_walk_Anim.character_walk_Anim, at AnimationSequence/2e6926ba39ba223f6ef9369f53a3ca1ec2170fb6
+[2026.04.29-09.22.23:954][570]LogSkeletalMesh: Building Skeletal Mesh character_walk...
+[2026.04.29-09.22.23:962][571]LogSkeletalMesh: Built Skeletal Mesh [0.01s] /Game/Characters/character_walk.character_walk
+[2026.04.29-09.22.24:066][572]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_8
+[2026.04.29-09.22.24:075][572]LogSkeletalMesh: USkeletalMeshComponent::InitArticulated : Could not find root physics body: '/Engine/Transient.World_8:PersistentLevel.SkeletalMeshActor_0.SkeletalMeshComponent0'
+[2026.04.29-09.22.24:075][572]LogWorld: UWorld::CleanupWorld for World_8, bSessionEnded=true, bCleanupResources=true
+[2026.04.29-09.22.24:075][572]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.22.24:078][572]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_9
+[2026.04.29-09.22.24:086][572]LogWorld: UWorld::CleanupWorld for World_9, bSessionEnded=true, bCleanupResources=true
+[2026.04.29-09.22.24:086][572]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.22.24:093][572]LogInterchangeEngine: Display: Interchange import completed [C:/Users/443042/OneD.../Character/Animation/character_walk.fbx]
+[2026.04.29-09.22.24:093][572]Interchange: Warning: [C:/Users/443042/OneDrive - Leeds Arts University/403 UNREAL/403 stuff/Assets/Character/Animation/character_walk.fbx : 'character_walk', SkeletalMesh] No smoothing group information was found for this mesh 'Cube_005' in the FBX file. Please make sure to enable the 'Export Smoothing Groups' option in the FBX Exporter before exporting the file.
+[2026.04.29-09.22.24:099][572]LogInterchangeEngine: [Pending] Importing - Operation completed.
+[2026.04.29-09.22.24:099][572]LogInterchangeEngine: [Success] Import Done
+[2026.04.29-09.22.24:128][573]LogUObjectHash: Compacting FUObjectHashTables data took   0.79ms
+[2026.04.29-09.22.24:242][574]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_10
+[2026.04.29-09.22.24:352][575]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_11
+[2026.04.29-09.22.24:417][576]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_12
+[2026.04.29-09.22.24:476][577]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_13
+[2026.04.29-09.22.26:944][650]LogAssetEditorSubsystem: Opening Asset editor for SkeletalMesh /Game/Characters/character_walk.character_walk
+[2026.04.29-09.22.26:956][650]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_14
+[2026.04.29-09.22.26:961][650]LogStreaming: Display: FlushAsyncLoading(701): 1 QueuedPackages, 0 AsyncPackages
+[2026.04.29-09.22.27:013][650]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_14:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.04.29-09.22.38:975][989]LogAssetEditorSubsystem: Opening Asset editor for AnimSequence /Game/Characters/character_walk_Anim.character_walk_Anim
+[2026.04.29-09.22.38:976][989]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_15
+[2026.04.29-09.22.38:981][989]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_15:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.04.29-09.22.39:158][989]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_16
+[2026.04.29-09.22.39:471][989]LogSlate: Took 0.005174 seconds to synchronously load lazily loaded font '../../../Engine/Content/Editor/Slate/Fonts/FontAwesome.ttf' (139K)
+[2026.04.29-09.22.39:483][989]LogUObjectGlobals: Warning: Failed to find object 'Class /Script/ApexDestruction.DestructibleMesh'
+[2026.04.29-09.22.39:488][989]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_17
+[2026.04.29-09.26.21:979][661]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 696.614990
+[2026.04.29-09.26.22:179][667]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.04.29-09.26.22:179][667]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 696.780579, Update Interval: 339.877930
+[2026.04.29-09.27.53:214][393]LogUObjectHash: Compacting FUObjectHashTables data took   0.93ms
+[2026.04.29-09.27.53:215][393]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/ThirdPerson/L_StartingHouse' took 0.049
+[2026.04.29-09.27.53:216][393]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter] ([2] browsable assets)...
+[2026.04.29-09.27.53:253][393]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter]
+[2026.04.29-09.27.53:253][393]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter]
+[2026.04.29-09.27.53:271][393]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_Auto1
+[2026.04.29-09.27.53:271][393]LogSavePackage: Moving '../../../../../../Unreal/Unreal_Project/Saved/BP_ThirdPersonCharacter_Auto18B90051B4BC7CCAE40CCEEA9F3DE14B6.tmp' to '../../../../../../Unreal/Unreal_Project/Saved/Autosaves/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_Auto1.uasset'
+[2026.04.29-09.27.53:272][393]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Characters/character_walk_PhysicsAsset] ([1] browsable assets)...
+[2026.04.29-09.27.53:283][393]OBJ SavePackage:     Rendered thumbnail for [PhysicsAsset /Game/Characters/character_walk_PhysicsAsset.character_walk_PhysicsAsset]
+[2026.04.29-09.27.53:283][393]OBJ SavePackage: Finished generating thumbnails for package [/Game/Characters/character_walk_PhysicsAsset]
+[2026.04.29-09.27.53:289][393]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Characters/character_walk_PhysicsAsset_Auto1
+[2026.04.29-09.27.53:290][393]LogSavePackage: Moving '../../../../../../Unreal/Unreal_Project/Saved/character_walk_PhysicsAsset_Auto36B24A9447CED49E884B74A7B414E0A9.tmp' to '../../../../../../Unreal/Unreal_Project/Saved/Autosaves/Game/Characters/character_walk_PhysicsAsset_Auto1.uasset'
+[2026.04.29-09.27.53:290][393]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Characters/character_walk_Skeleton] ([1] browsable assets)...
+[2026.04.29-09.27.53:300][393]OBJ SavePackage:     Rendered thumbnail for [Skeleton /Game/Characters/character_walk_Skeleton.character_walk_Skeleton]
+[2026.04.29-09.27.53:300][393]OBJ SavePackage: Finished generating thumbnails for package [/Game/Characters/character_walk_Skeleton]
+[2026.04.29-09.27.53:307][393]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Characters/character_walk_Skeleton_Auto1
+[2026.04.29-09.27.53:307][393]LogSavePackage: Moving '../../../../../../Unreal/Unreal_Project/Saved/character_walk_Skeleton_Auto1C7DADFBE48B4AB3D045840BE4AA1AD4B.tmp' to '../../../../../../Unreal/Unreal_Project/Saved/Autosaves/Game/Characters/character_walk_Skeleton_Auto1.uasset'
+[2026.04.29-09.27.53:307][393]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Characters/character_walk] ([1] browsable assets)...
+[2026.04.29-09.27.53:315][393]OBJ SavePackage:     Rendered thumbnail for [SkeletalMesh /Game/Characters/character_walk.character_walk]
+[2026.04.29-09.27.53:315][393]OBJ SavePackage: Finished generating thumbnails for package [/Game/Characters/character_walk]
+[2026.04.29-09.27.53:315][393]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Characters/character_walk" FILE="../../../../../../Unreal/Unreal_Project/Saved/Autosaves/Game/Characters/character_walk_Auto1.uasset" SILENT=false AUTOSAVING=true
+[2026.04.29-09.27.53:323][393]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Characters/character_walk_Auto1
+[2026.04.29-09.27.53:323][393]LogSavePackage: Moving '../../../../../../Unreal/Unreal_Project/Saved/character_walk_Auto15014F1D7452E5409EB34AF90C984A32C.tmp' to '../../../../../../Unreal/Unreal_Project/Saved/Autosaves/Game/Characters/character_walk_Auto1.uasset'
+[2026.04.29-09.27.53:323][393]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Characters/character_walk_Anim] ([1] browsable assets)...
+[2026.04.29-09.27.53:332][393]OBJ SavePackage:     Rendered thumbnail for [AnimSequence /Game/Characters/character_walk_Anim.character_walk_Anim]
+[2026.04.29-09.27.53:332][393]OBJ SavePackage: Finished generating thumbnails for package [/Game/Characters/character_walk_Anim]
+[2026.04.29-09.27.53:339][393]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Characters/character_walk_Anim_Auto1
+[2026.04.29-09.27.53:339][393]LogSavePackage: Moving '../../../../../../Unreal/Unreal_Project/Saved/character_walk_Anim_Auto12191E849438E426EDCEE58AD5AAA858F.tmp' to '../../../../../../Unreal/Unreal_Project/Saved/Autosaves/Game/Characters/character_walk_Anim_Auto1.uasset'
+[2026.04.29-09.27.53:340][393]LogFileHelpers: Auto-saving content packages took 0.126
+[2026.04.29-09.27.57:354][513]LogUObjectHash: Compacting FUObjectHashTables data took   0.91ms
+[2026.04.29-09.27.58:387][513]LogSlate: Window 'Delete Assets' being destroyed
+[2026.04.29-09.27.58:460][513]LogWorld: UWorld::CleanupWorld for World_17, bSessionEnded=true, bCleanupResources=true
+[2026.04.29-09.27.58:461][513]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.27.58:502][513]LogWorld: UWorld::CleanupWorld for World_16, bSessionEnded=true, bCleanupResources=true
+[2026.04.29-09.27.58:502][513]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.27.58:506][513]LogWorld: UWorld::CleanupWorld for World_15, bSessionEnded=true, bCleanupResources=true
+[2026.04.29-09.27.58:506][513]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.27.58:575][513]LogWorld: UWorld::CleanupWorld for World_14, bSessionEnded=true, bCleanupResources=true
+[2026.04.29-09.27.58:575][513]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.27.58:584][513]LogUObjectGlobals: Force Deleting 4 Package(s):
+	Asset Name: /Game/Characters/character_walk_Skeleton.character_walk_Skeleton
+	Asset Type: Skeleton
+	Asset Name: /Game/Characters/character_walk_PhysicsAsset.character_walk_PhysicsAsset
+	Asset Type: PhysicsAsset
+	Asset Name: /Game/Characters/character_walk_Anim.character_walk_Anim
+	Asset Type: AnimSequence
+	Asset Name: /Game/Characters/character_walk.character_walk
+	Asset Type: SkeletalMesh
+[2026.04.29-09.27.58:743][513]LogAnimation: Warning: Invalid animation skeleton
+[2026.04.29-09.27.58:971][513]LogUObjectHash: Compacting FUObjectHashTables data took   0.72ms
+[2026.04.29-09.27.58:992][513]LogUObjectHash: Compacting FUObjectHashTables data took   0.66ms
+[2026.04.29-09.27.59:010][513]LogUObjectHash: Compacting FUObjectHashTables data took   0.47ms
+[2026.04.29-09.27.59:032][513]LogUObjectHash: Compacting FUObjectHashTables data took   0.35ms
+[2026.04.29-09.28.02:240][562]LogStreaming: Display: FlushAsyncLoading(707): 1 QueuedPackages, 0 AsyncPackages
+[2026.04.29-09.28.02:279][562]LogInterchangeEngine: Display: Interchange start importing source [C:/Users/443042/OneDrive - Leeds Arts University/403 UNREAL/403 stuff/Assets/Character/Animation/character_walk2.fbx]
+[2026.04.29-09.28.03:568][562]LogSlate: Window 'Import Content' being destroyed
+[2026.04.29-09.28.03:593][562]LogInterchangeEngine: [Pending] Importing
+[2026.04.29-09.28.03:644][563]LogStreaming: Display: FlushAsyncLoading(708): 1 QueuedPackages, 0 AsyncPackages
+[2026.04.29-09.28.03:688][564]LogStreaming: Display: FlushAsyncLoading(710): 1 QueuedPackages, 0 AsyncPackages
+[2026.04.29-09.28.03:734][565]LogStreaming: Display: FlushAsyncLoading(711): 1 QueuedPackages, 0 AsyncPackages
+[2026.04.29-09.28.03:767][566]LogAnimationCompression: Display: Building compressed animation data for AnimSequence /Game/Characters/character_walk2_Anim.character_walk2_Anim (Required Memory Estimate: 0.42 MB)
+[2026.04.29-09.28.03:769][566]LogAnimationCompression: Display: Storing compressed animation data for /Game/Characters/character_walk2_Anim.character_walk2_Anim, at AnimationSequence/dca980adcbfb20e39c50ae74aac29a4bd827078e
+[2026.04.29-09.28.03:772][566]LogSkeletalMesh: Building Skeletal Mesh character_walk2...
+[2026.04.29-09.28.03:777][567]LogSkeletalMesh: Built Skeletal Mesh [0.01s] /Game/Characters/character_walk2.character_walk2
+[2026.04.29-09.28.03:850][568]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_18
+[2026.04.29-09.28.03:858][568]LogSkeletalMesh: USkeletalMeshComponent::InitArticulated : Could not find root physics body: '/Engine/Transient.World_18:PersistentLevel.SkeletalMeshActor_0.SkeletalMeshComponent0'
+[2026.04.29-09.28.03:858][568]LogWorld: UWorld::CleanupWorld for World_18, bSessionEnded=true, bCleanupResources=true
+[2026.04.29-09.28.03:858][568]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.28.03:860][568]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_19
+[2026.04.29-09.28.03:865][568]LogWorld: UWorld::CleanupWorld for World_19, bSessionEnded=true, bCleanupResources=true
+[2026.04.29-09.28.03:865][568]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.28.03:871][568]LogInterchangeEngine: Display: Interchange import completed [C:/Users/443042/OneD.../Character/Animation/character_walk2.fbx]
+[2026.04.29-09.28.03:871][568]Interchange: Warning: [C:/Users/443042/OneDrive - Leeds Arts University/403 UNREAL/403 stuff/Assets/Character/Animation/character_walk2.fbx : 'character_walk2', SkeletalMesh] No smoothing group information was found for this mesh 'Cube_005' in the FBX file. Please make sure to enable the 'Export Smoothing Groups' option in the FBX Exporter before exporting the file.
+[2026.04.29-09.28.03:884][568]LogInterchangeEngine: [Pending] Importing - Operation completed.
+[2026.04.29-09.28.03:884][568]LogInterchangeEngine: [Success] Import Done
+[2026.04.29-09.28.03:903][569]LogUObjectHash: Compacting FUObjectHashTables data took   0.71ms
+[2026.04.29-09.28.04:033][570]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_20
+[2026.04.29-09.28.04:102][571]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_21
+[2026.04.29-09.28.04:894][593]LogAssetEditorSubsystem: Opening Asset editor for AnimSequence /Game/Characters/character_walk2_Anim.character_walk2_Anim
+[2026.04.29-09.28.04:895][593]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_22
+[2026.04.29-09.28.04:902][593]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_22:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.04.29-09.28.05:096][593]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_23
+[2026.04.29-09.28.05:364][593]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_24
+[2026.04.29-09.28.22:257][ 98]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.04.29-09.28.22:283][ 98]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Characters/character_walk2_Anim] ([1] browsable assets)...
+[2026.04.29-09.28.22:291][ 98]OBJ SavePackage:     Rendered thumbnail for [AnimSequence /Game/Characters/character_walk2_Anim.character_walk2_Anim]
+[2026.04.29-09.28.22:291][ 98]OBJ SavePackage: Finished generating thumbnails for package [/Game/Characters/character_walk2_Anim]
+[2026.04.29-09.28.22:291][ 98]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Characters/character_walk2_Anim" FILE="../../../../../../Unreal/Unreal_Project/Content/Characters/character_walk2_Anim.uasset" SILENT=true
+[2026.04.29-09.28.22:300][ 98]LogSavePackage: Moving output files for package: /Game/Characters/character_walk2_Anim
+[2026.04.29-09.28.22:300][ 98]LogSavePackage: Moving '../../../../../../Unreal/Unreal_Project/Saved/character_walk2_Anim70713455496B978C82C65FB16BA79453.tmp' to '../../../../../../Unreal/Unreal_Project/Content/Characters/character_walk2_Anim.uasset'
+[2026.04.29-09.28.22:312][ 98]LogFileHelpers: InternalPromptForCheckoutAndSave took 54.180 ms (total: 147.943 ms)
+[2026.04.29-09.28.22:349][ 98]LogContentValidation: Display: Starting to validate 1 assets
+[2026.04.29-09.28.22:349][ 98]LogContentValidation: Enabled validators:
+[2026.04.29-09.28.22:349][ 98]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.04.29-09.28.22:349][ 98]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.04.29-09.28.22:349][ 98]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.04.29-09.28.22:349][ 98]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.04.29-09.28.22:349][ 98]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.04.29-09.28.22:349][ 98]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.04.29-09.28.22:349][ 98]AssetCheck: /Game/Characters/character_walk2_Anim Validating asset
+[2026.04.29-09.28.22:370][ 98]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Unreal/Unreal_Project/Saved/SourceControl/UncontrolledChangelists.json
+[2026.04.29-09.32.06:296][847]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1041.974121
+[2026.04.29-09.32.06:528][854]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.04.29-09.32.06:528][854]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1042.173828, Update Interval: 315.516846
+[2026.04.29-09.33.10:175][524]LogStreaming: Display: FlushAsyncLoading(712): 1 QueuedPackages, 0 AsyncPackages
+[2026.04.29-09.33.10:184][524]LogInterchangeEngine: [Pending] Importing
+[2026.04.29-09.33.10:184][524]LogInterchangeEngine: Display: Interchange start importing source [C:/Users/443042/OneDrive - Leeds Arts University/Documents/castle_rim_for_fountain.FBX]
+[2026.04.29-09.33.10:347][529]LogStaticMesh: Display: Building static mesh castle_rim_for_fountain (Required Memory Estimate: 0.315054 MB)...
+[2026.04.29-09.33.10:348][529]LogStaticMesh: Adjacency [0.00s], tris: 196, UVs 1
+[2026.04.29-09.33.10:348][529]LogStaticMesh: Clustering [0.00s]. Ratio: 1.000000
+[2026.04.29-09.33.10:348][529]LogStaticMesh: Leaves [0.00s]
+[2026.04.29-09.33.10:350][529]LogStaticMesh: Reduce [0.00s]
+[2026.04.29-09.33.10:350][529]LogStaticMesh: Fallback [0.00s], num tris: 196
+[2026.04.29-09.33.10:351][529]LogStaticMesh: Fallback [0.00s], num tris: 196
+[2026.04.29-09.33.10:351][529]LogStaticMesh: ConstrainClusters:
+[2026.04.29-09.33.10:351][529]LogStaticMesh:   Input: 3 Clusters, 322 Triangles and 439 Vertices
+[2026.04.29-09.33.10:351][529]LogStaticMesh:   Output without splits: 3 Clusters, 322 Triangles and 439 Vertices
+[2026.04.29-09.33.10:351][529]LogStaticMesh:   Output with splits: 3 Clusters, 322 Triangles and 439 Vertices
+[2026.04.29-09.33.10:351][529]LogStaticMesh: Material Stats - Unique Materials: 1, Fast Path Clusters: 3, Slow Path Clusters: 0, 1 Material: 3, 2 Materials: 0, 3 Materials: 0, At Least 4 Materials: 0
+[2026.04.29-09.33.10:351][529]LogStaticMesh: WritePages:
+[2026.04.29-09.33.10:351][529]LogStaticMesh:   Root: GPU size: 5872 bytes. 1 Pages. 5872.000 bytes per page (17.920% utilization).
+[2026.04.29-09.33.10:351][529]LogStaticMesh:   Streaming: 0 bytes.
+[2026.04.29-09.33.10:351][529]LogStaticMesh:   Page data disk size: 4832 bytes. Fixup data size: 40 bytes.
+[2026.04.29-09.33.10:351][529]LogStaticMesh:   Total GPU size: 5872 bytes, Total disk size: 4872 bytes.
+[2026.04.29-09.33.10:351][529]LogStaticMesh: Encode [0.00s]
+[2026.04.29-09.33.10:351][529]LogStaticMesh: NaniteBuild [0.00s]
+[2026.04.29-09.33.10:358][529]LogStaticMesh: Built static mesh [0.01s] /Game/Models/fountain/castle_rim_for_fountain.castle_rim_for_fountain
+[2026.04.29-09.33.10:368][529]LogStaticMesh: Warning: The difference between RenderData Bounds (Origin=X=-11.323 Y=52.915 Z=19.718, BoxExtent=(X=369.605 Y=306.258 Z=391.759), SphereRadius=(805.165771)) and MeshDescription Bounds (Origin=X=-11.323 Y=52.469 Z=26.597, BoxExtent=(X=369.605 Y=305.812 Z=384.879), SphereRadius=(547.929377)) is significative for StaticMesh /Game/Models/fountain/castle_rim_for_fountain.castle_rim_for_fountain
+[2026.04.29-09.33.10:622][530]LogStaticMesh: Warning: The difference between RenderData Bounds (Origin=X=-11.323 Y=52.915 Z=19.718, BoxExtent=(X=369.605 Y=306.258 Z=391.759), SphereRadius=(805.165771)) and MeshDescription Bounds (Origin=X=-11.323 Y=52.469 Z=26.597, BoxExtent=(X=369.605 Y=305.812 Z=384.879), SphereRadius=(547.929377)) is significative for StaticMesh /Game/Models/fountain/castle_rim_for_fountain.castle_rim_for_fountain
+[2026.04.29-09.33.10:642][530]LogInterchangeEngine: Display: Interchange import completed [C:/Users/443042/OneD...University/Documents/castle_rim_for_fountain.FBX]
+[2026.04.29-09.33.10:642][530]Interchange: Warning: [C:/Users/443042/OneDrive - Leeds Arts University/Documents/castle_rim_for_fountain.FBX : 'castle_rim_for_fountain', StaticMesh] No smoothing group information was found for this mesh 'Cylinder_001' in the FBX file. Please make sure to enable the 'Export Smoothing Groups' option in the FBX Exporter before exporting the file.
+[2026.04.29-09.33.10:652][530]LogInterchangeEngine: [Pending] Importing - Operation completed.
+[2026.04.29-09.33.10:652][530]LogInterchangeEngine: [Success] Import Done
+[2026.04.29-09.33.11:592][554]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Models/fountain/castle_rim_for_fountain.castle_rim_for_fountain
+[2026.04.29-09.33.11:592][554]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Models/fountain/castle_rim_for_fountain.castle_rim_for_fountain
+[2026.04.29-09.33.11:592][554]LogActorFactory: Actor Factory spawned StaticMesh /Game/Models/fountain/castle_rim_for_fountain.castle_rim_for_fountain as actor: StaticMeshActor /Game/ThirdPerson/L_StartingHouse.L_StartingHouse:PersistentLevel.StaticMeshActor_8
+[2026.04.29-09.33.12:050][567]LogUObjectHash: Compacting FUObjectHashTables data took   0.92ms
+[2026.04.29-09.33.12:053][567]LogEditorActor: Deleted 0 Actors (0.036 secs)
+[2026.04.29-09.33.12:058][567]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Models/fountain/castle_rim_for_fountain.castle_rim_for_fountain
+[2026.04.29-09.33.12:059][567]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/Models/fountain/castle_rim_for_fountain.castle_rim_for_fountain
+[2026.04.29-09.33.12:060][567]LogActorFactory: Actor Factory spawned StaticMesh /Game/Models/fountain/castle_rim_for_fountain.castle_rim_for_fountain as actor: StaticMeshActor /Game/ThirdPerson/L_StartingHouse.L_StartingHouse:PersistentLevel.StaticMeshActor_9
+[2026.04.29-09.33.53:258][798]LogAssetEditorSubsystem: Opening Asset editor for SkeletalMesh /Game/Characters/character_walk2.character_walk2
+[2026.04.29-09.33.53:258][798]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_25
+[2026.04.29-09.33.53:264][798]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_25:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.04.29-09.34.26:335][770]LogUObjectHash: Compacting FUObjectHashTables data took   0.74ms
+[2026.04.29-09.34.27:084][791]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.04.29-09.34.27:120][791]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter] ([2] browsable assets)...
+[2026.04.29-09.34.27:127][791]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter]
+[2026.04.29-09.34.27:127][791]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter]
+[2026.04.29-09.34.27:127][791]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter" FILE="../../../../../../Unreal/Unreal_Project/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset" SILENT=true
+[2026.04.29-09.34.27:146][791]LogSavePackage: Moving output files for package: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter
+[2026.04.29-09.34.27:146][791]LogSavePackage: Moving '../../../../../../Unreal/Unreal_Project/Saved/BP_ThirdPersonCharacter03B5BD184AF95FDCA08A1C99CD35AEC3.tmp' to '../../../../../../Unreal/Unreal_Project/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset'
+[2026.04.29-09.34.27:154][791]LogFileHelpers: InternalPromptForCheckoutAndSave took 68.876 ms (total: 216.819 ms)
+[2026.04.29-09.34.27:178][791]LogContentValidation: Display: Starting to validate 1 assets
+[2026.04.29-09.34.27:179][791]LogContentValidation: Enabled validators:
+[2026.04.29-09.34.27:179][791]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.04.29-09.34.27:179][791]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.04.29-09.34.27:179][791]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.04.29-09.34.27:179][791]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.04.29-09.34.27:179][791]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.04.29-09.34.27:179][791]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.04.29-09.34.27:179][791]AssetCheck: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter Validating asset
+[2026.04.29-09.34.33:283][972]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: BP_ThirdPersonCharacter_C_0 /Engine/Transient.World_4:PersistentLevel.BP_ThirdPersonCharacter_C_0.CharacterMesh0 Bone: 'Root' 
+[2026.04.29-09.34.33:283][972]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: BP_ThirdPersonCharacter_C_0 /Engine/Transient.World_4:PersistentLevel.BP_ThirdPersonCharacter_C_0.CharacterMesh0 Bone: 'Head' 
+[2026.04.29-09.34.33:283][972]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: BP_ThirdPersonCharacter_C_0 /Engine/Transient.World_4:PersistentLevel.BP_ThirdPersonCharacter_C_0.CharacterMesh0 Bone: 'Arm2' 
+[2026.04.29-09.34.33:484][978]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: BP_ThirdPersonCharacter_C_0 /Engine/Transient.World_4:PersistentLevel.BP_ThirdPersonCharacter_C_0.CharacterMesh0 Bone: 'Root' 
+[2026.04.29-09.34.33:484][978]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: BP_ThirdPersonCharacter_C_0 /Engine/Transient.World_4:PersistentLevel.BP_ThirdPersonCharacter_C_0.CharacterMesh0 Bone: 'Head' 
+[2026.04.29-09.34.33:484][978]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: BP_ThirdPersonCharacter_C_0 /Engine/Transient.World_4:PersistentLevel.BP_ThirdPersonCharacter_C_0.CharacterMesh0 Bone: 'Arm2' 
+[2026.04.29-09.34.36:009][ 52]LogUObjectHash: Compacting FUObjectHashTables data took   0.79ms
+[2026.04.29-09.34.36:456][ 64]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.04.29-09.34.36:487][ 64]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter] ([2] browsable assets)...
+[2026.04.29-09.34.36:495][ 64]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter]
+[2026.04.29-09.34.36:495][ 64]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter]
+[2026.04.29-09.34.36:495][ 64]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter" FILE="../../../../../../Unreal/Unreal_Project/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset" SILENT=true
+[2026.04.29-09.34.36:512][ 64]LogSavePackage: Moving output files for package: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter
+[2026.04.29-09.34.36:513][ 64]LogSavePackage: Moving '../../../../../../Unreal/Unreal_Project/Saved/BP_ThirdPersonCharacter60A38B87464CBF2A95EFA0A38E119A55.tmp' to '../../../../../../Unreal/Unreal_Project/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset'
+[2026.04.29-09.34.36:520][ 64]LogFileHelpers: InternalPromptForCheckoutAndSave took 63.746 ms (total: 280.566 ms)
+[2026.04.29-09.34.36:555][ 64]LogContentValidation: Display: Starting to validate 1 assets
+[2026.04.29-09.34.36:555][ 64]LogContentValidation: Enabled validators:
+[2026.04.29-09.34.36:555][ 64]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.04.29-09.34.36:555][ 64]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.04.29-09.34.36:555][ 64]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.04.29-09.34.36:555][ 64]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.04.29-09.34.36:555][ 64]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.04.29-09.34.36:555][ 64]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.04.29-09.34.36:555][ 64]AssetCheck: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter Validating asset
+[2026.04.29-09.34.48:828][431]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.04.29-09.34.48:832][431]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.04.29-09.34.48:832][431]LogPlayLevel: Creating play world package: /Game/ThirdPerson/UEDPIE_0_L_StartingHouse
+[2026.04.29-09.34.48:834][431]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001930s)
+[2026.04.29-09.34.48:834][431]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/L_StartingHouse.L_StartingHouse to /Game/ThirdPerson/UEDPIE_0_L_StartingHouse.L_StartingHouse (0.001960s)
+[2026.04.29-09.34.48:852][431]LogUObjectHash: Compacting FUObjectHashTables data took   0.69ms
+[2026.04.29-09.34.48:855][431]LogChaosDD: Creating Chaos Debug Draw Scene for world L_StartingHouse
+[2026.04.29-09.34.48:857][431]LogPlayLevel: PIE: World Init took: (0.001359s)
+[2026.04.29-09.34.48:857][431]LogAudio: Display: Creating Audio Device:                 Id: 5, Scope: Unique, Realtime: True
+[2026.04.29-09.34.48:857][431]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.04.29-09.34.48:857][431]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.04.29-09.34.48:857][431]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.04.29-09.34.48:857][431]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.04.29-09.34.48:857][431]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.04.29-09.34.48:857][431]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.04.29-09.34.48:857][431]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.04.29-09.34.48:857][431]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.04.29-09.34.48:857][431]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.04.29-09.34.48:857][431]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.04.29-09.34.48:857][431]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.04.29-09.34.48:859][431]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.04.29-09.34.48:874][431]LogAudioMixer: Display: Using Audio Hardware Device PL2492Q (NVIDIA High Definition Audio)
+[2026.04.29-09.34.48:874][431]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.04.29-09.34.48:874][431]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.04.29-09.34.48:874][431]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.04.29-09.34.48:874][431]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=5
+[2026.04.29-09.34.48:874][431]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=5
+[2026.04.29-09.34.48:877][431]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=5
+[2026.04.29-09.34.48:877][431]LogInit: FAudioDevice initialized with ID 5.
+[2026.04.29-09.34.48:877][431]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=5
+[2026.04.29-09.34.48:877][431]LogAudio: Display: Audio Device (ID: 5) registered with world 'L_StartingHouse'.
+[2026.04.29-09.34.48:877][431]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 5
+[2026.04.29-09.34.48:880][431]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.04.29-09.34.48:881][431]LogWorld: Bringing World /Game/ThirdPerson/UEDPIE_0_L_StartingHouse.L_StartingHouse up for play (max tick rate 0) at 2026.04.29-10.34.48
+[2026.04.29-09.34.48:881][431]LogWorld: Bringing up level for play took: 0.000886
+[2026.04.29-09.34.48:883][431]LogOnline: OSS: Created online subsystem instance for: :Context_30
+[2026.04.29-09.34.48:885][431]PIE: Server logged in
+[2026.04.29-09.34.48:887][431]PIE: Play in editor total start time 0.055 seconds.
+[2026.04.29-09.34.48:900][431]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.04.29-09.34.55:701][635]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.04.29-09.34.55:701][635]LogWorld: BeginTearingDown for /Game/ThirdPerson/UEDPIE_0_L_StartingHouse
+[2026.04.29-09.34.55:701][635]LogWorld: UWorld::CleanupWorld for L_StartingHouse, bSessionEnded=true, bCleanupResources=true
+[2026.04.29-09.34.55:701][635]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.34.55:703][635]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.04.29-09.34.55:706][635]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.34.55:723][635]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.04.29-09.34.55:723][635]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 5
+[2026.04.29-09.34.55:723][635]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=5, StreamState=4
+[2026.04.29-09.34.55:725][635]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=5, StreamState=2
+[2026.04.29-09.34.55:729][635]LogUObjectHash: Compacting FUObjectHashTables data took   0.85ms
+[2026.04.29-09.34.55:897][638]LogPlayLevel: Display: Destroying online subsystem :Context_30
+[2026.04.29-09.36.41:415][801]LogInterchangeEngine: [Pending] Importing
+[2026.04.29-09.36.41:415][801]LogInterchangeEngine: Display: Interchange start importing source [C:/Users/443042/OneDrive - Leeds Arts University/403 UNREAL/403 stuff/Assets/Character/Animation/character_walk2.fbx]
+[2026.04.29-09.36.41:595][805]LogAnimationCompression: Display: Building compressed animation data for AnimSequence /Game/Characters/character_walk2_Anim.character_walk2_Anim (Required Memory Estimate: 0.42 MB)
+[2026.04.29-09.36.41:595][805]LogSkeletalMesh: Building Skeletal Mesh character_walk2...
+[2026.04.29-09.36.41:597][805]LogAnimationCompression: Display: Storing compressed animation data for /Game/Characters/character_walk2_Anim.character_walk2_Anim, at AnimationSequence/a18219fd43f9e7d5eef21d8720375430aee86549
+[2026.04.29-09.36.41:601][805]LogSkeletalMesh: Built Skeletal Mesh [0.01s] /Game/Characters/character_walk2.character_walk2
+[2026.04.29-09.36.41:783][807]LogInterchangeEngine: Display: Interchange import completed [C:/Users/443042/OneD.../Character/Animation/character_walk2.fbx]
+[2026.04.29-09.36.41:784][807]Interchange: Warning: [C:/Users/443042/OneDrive - Leeds Arts University/403 UNREAL/403 stuff/Assets/Character/Animation/character_walk2.fbx : 'character_walk2', SkeletalMesh] No smoothing group information was found for this mesh 'Cube_001' in the FBX file. Please make sure to enable the 'Export Smoothing Groups' option in the FBX Exporter before exporting the file.
+[2026.04.29-09.36.41:795][807]LogInterchangeEngine: [Pending] Importing - Operation completed.
+[2026.04.29-09.36.41:795][807]LogInterchangeEngine: [Success] Import Done
+[2026.04.29-09.36.52:231][114]LogMaterial: Display: Material /Game/Models/M_CloudPath.M_CloudPath needed to have new flag set bUsedWithSkeletalMesh !
+[2026.04.29-09.36.54:686][180]LogStreaming: Display: FlushAsyncLoading(721): 1 QueuedPackages, 0 AsyncPackages
+[2026.04.29-09.36.57:378][254]LogUObjectHash: Compacting FUObjectHashTables data took   0.81ms
+[2026.04.29-09.36.57:766][264]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.04.29-09.36.57:805][264]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter] ([2] browsable assets)...
+[2026.04.29-09.36.57:811][264]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter]
+[2026.04.29-09.36.57:811][264]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter]
+[2026.04.29-09.36.57:811][264]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter" FILE="../../../../../../Unreal/Unreal_Project/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset" SILENT=true
+[2026.04.29-09.36.57:830][264]LogSavePackage: Moving output files for package: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter
+[2026.04.29-09.36.57:831][264]LogSavePackage: Moving '../../../../../../Unreal/Unreal_Project/Saved/BP_ThirdPersonCharacterC0AE3EBF4F90FA24F440DDB1712BE454.tmp' to '../../../../../../Unreal/Unreal_Project/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset'
+[2026.04.29-09.36.57:840][264]LogFileHelpers: InternalPromptForCheckoutAndSave took 73.369 ms (total: 353.935 ms)
+[2026.04.29-09.36.57:872][264]LogContentValidation: Display: Starting to validate 1 assets
+[2026.04.29-09.36.57:872][264]LogContentValidation: Enabled validators:
+[2026.04.29-09.36.57:872][264]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.04.29-09.36.57:872][264]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.04.29-09.36.57:872][264]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.04.29-09.36.57:872][264]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.04.29-09.36.57:872][264]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.04.29-09.36.57:872][264]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.04.29-09.36.57:873][264]AssetCheck: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter Validating asset
+[2026.04.29-09.37.05:842][498]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_26
+[2026.04.29-09.37.07:980][498]LogSlate: Window 'Create Animation Blueprint' being destroyed
+[2026.04.29-09.37.07:993][498]LogContentBrowser: Deferred new asset file creation: NewAnimBlueprint
+[2026.04.29-09.37.08:003][498]LogContentBrowser: Creating deferred item: NewAnimBlueprint
+[2026.04.29-09.37.08:043][499]LogContentBrowser: Renaming the item being created (Deferred Item: NewAnimBlueprint).
+[2026.04.29-09.37.09:982][557]LogContentBrowser: Attempting asset rename: NewAnimBlueprint -> BP_Anim
+[2026.04.29-09.37.09:993][557]LogContentBrowser: End creating deferred item NewAnimBlueprint
+[2026.04.29-09.37.09:994][557]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_27
+[2026.04.29-09.37.10:132][561]LogAssetEditorSubsystem: Opening Asset editor for AnimBlueprint /Game/Characters/BP_Anim.BP_Anim
+[2026.04.29-09.37.10:133][561]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_28
+[2026.04.29-09.37.10:137][561]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_29
+[2026.04.29-09.37.10:142][561]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_29:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.04.29-09.37.10:357][561]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_30
+[2026.04.29-09.37.32:328][197]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1368.378540
+[2026.04.29-09.37.32:510][203]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.04.29-09.37.32:510][203]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1368.527466, Update Interval: 324.602814
+[2026.04.29-09.38.04:706][151]LogBlueprint: Warning: [AssetLog] /Game/Characters/BP_Anim.BP_Anim: [Compiler] Walk to Idle  will never be taken, please connect something to  Can Enter Transition
+[2026.04.29-09.38.04:708][151]LogBlueprint: Warning: [AssetLog] /Game/Characters/BP_Anim.BP_Anim: [Compiler] Node  Result  uses potentially thread-unsafe call  Get Owning Actor . Disable threaded update or use a thread-safe call. Function may need BlueprintThreadSafe metadata adding.
+[2026.04.29-09.38.04:708][151]LogBlueprint: Warning: [AssetLog] /Game/Characters/BP_Anim.BP_Anim: [Compiler] Node  Result  uses potentially thread-unsafe call  Get Owning Actor . Disable threaded update or use a thread-safe call. Function may need BlueprintThreadSafe metadata adding.
+[2026.04.29-09.38.04:752][151]LogUObjectHash: Compacting FUObjectHashTables data took   0.84ms
+[2026.04.29-09.38.05:485][172]LogSlateStyle: Warning: Missing Resource from 'CoreStyle' Style: 'Unable to find Color 'Graph.Node.Comment.TextColor'.'
+[2026.04.29-09.38.16:471][498]LogBlueprint: Warning: [AssetLog] /Game/Characters/BP_Anim.BP_Anim: [Compiler] Node  Result  uses potentially thread-unsafe call  Get Owning Actor . Disable threaded update or use a thread-safe call. Function may need BlueprintThreadSafe metadata adding.
+[2026.04.29-09.38.16:471][498]LogBlueprint: Warning: [AssetLog] /Game/Characters/BP_Anim.BP_Anim: [Compiler] Node  Result  uses potentially thread-unsafe call  Get Owning Actor . Disable threaded update or use a thread-safe call. Function may need BlueprintThreadSafe metadata adding.
+[2026.04.29-09.38.16:471][498]LogBlueprint: Warning: [AssetLog] /Game/Characters/BP_Anim.BP_Anim: [Compiler] Node  Result  uses potentially thread-unsafe call  Get Owning Actor . Disable threaded update or use a thread-safe call. Function may need BlueprintThreadSafe metadata adding.
+[2026.04.29-09.38.16:471][498]LogBlueprint: Warning: [AssetLog] /Game/Characters/BP_Anim.BP_Anim: [Compiler] Node  Result  uses potentially thread-unsafe call  Get Owning Actor . Disable threaded update or use a thread-safe call. Function may need BlueprintThreadSafe metadata adding.
+[2026.04.29-09.38.16:500][498]LogUObjectHash: Compacting FUObjectHashTables data took   0.81ms
+[2026.04.29-09.38.23:813][716]LogBlueprint: Warning: [AssetLog] /Game/Characters/BP_Anim.BP_Anim: [Compiler] Node  Result  uses potentially thread-unsafe call  Get Owning Actor . Disable threaded update or use a thread-safe call. Function may need BlueprintThreadSafe metadata adding.
+[2026.04.29-09.38.23:813][716]LogBlueprint: Warning: [AssetLog] /Game/Characters/BP_Anim.BP_Anim: [Compiler] Node  Result  uses potentially thread-unsafe call  Get Owning Actor . Disable threaded update or use a thread-safe call. Function may need BlueprintThreadSafe metadata adding.
+[2026.04.29-09.38.23:813][716]LogBlueprint: Warning: [AssetLog] /Game/Characters/BP_Anim.BP_Anim: [Compiler] Node  Result  uses potentially thread-unsafe call  Get Owning Actor . Disable threaded update or use a thread-safe call. Function may need BlueprintThreadSafe metadata adding.
+[2026.04.29-09.38.23:813][716]LogBlueprint: Warning: [AssetLog] /Game/Characters/BP_Anim.BP_Anim: [Compiler] Node  Result  uses potentially thread-unsafe call  Get Owning Actor . Disable threaded update or use a thread-safe call. Function may need BlueprintThreadSafe metadata adding.
+[2026.04.29-09.38.23:841][716]LogUObjectHash: Compacting FUObjectHashTables data took   0.80ms
+[2026.04.29-09.38.36:054][ 81]LogBlueprint: Warning: [AssetLog] /Game/Characters/BP_Anim.BP_Anim: [Compiler] Node  Result  uses potentially thread-unsafe call  Get Owning Actor . Disable threaded update or use a thread-safe call. Function may need BlueprintThreadSafe metadata adding.
+[2026.04.29-09.38.36:054][ 81]LogBlueprint: Warning: [AssetLog] /Game/Characters/BP_Anim.BP_Anim: [Compiler] Node  Result  uses potentially thread-unsafe call  Get Owning Actor . Disable threaded update or use a thread-safe call. Function may need BlueprintThreadSafe metadata adding.
+[2026.04.29-09.38.36:054][ 81]LogBlueprint: Warning: [AssetLog] /Game/Characters/BP_Anim.BP_Anim: [Compiler] Node  Result  uses potentially thread-unsafe call  Get Owning Actor . Disable threaded update or use a thread-safe call. Function may need BlueprintThreadSafe metadata adding.
+[2026.04.29-09.38.36:054][ 81]LogBlueprint: Warning: [AssetLog] /Game/Characters/BP_Anim.BP_Anim: [Compiler] Node  Result  uses potentially thread-unsafe call  Get Owning Actor . Disable threaded update or use a thread-safe call. Function may need BlueprintThreadSafe metadata adding.
+[2026.04.29-09.38.36:082][ 81]LogUObjectHash: Compacting FUObjectHashTables data took   0.77ms
+[2026.04.29-09.38.40:300][207]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.04.29-09.38.40:304][207]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.04.29-09.38.40:305][207]LogPlayLevel: Creating play world package: /Game/ThirdPerson/UEDPIE_0_L_StartingHouse
+[2026.04.29-09.38.40:307][207]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001986s)
+[2026.04.29-09.38.40:307][207]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/L_StartingHouse.L_StartingHouse to /Game/ThirdPerson/UEDPIE_0_L_StartingHouse.L_StartingHouse (0.002016s)
+[2026.04.29-09.38.40:328][207]LogUObjectHash: Compacting FUObjectHashTables data took   0.72ms
+[2026.04.29-09.38.40:331][207]LogChaosDD: Creating Chaos Debug Draw Scene for world L_StartingHouse
+[2026.04.29-09.38.40:332][207]LogPlayLevel: PIE: World Init took: (0.001372s)
+[2026.04.29-09.38.40:332][207]LogAudio: Display: Creating Audio Device:                 Id: 6, Scope: Unique, Realtime: True
+[2026.04.29-09.38.40:332][207]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.04.29-09.38.40:332][207]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.04.29-09.38.40:332][207]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.04.29-09.38.40:332][207]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.04.29-09.38.40:332][207]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.04.29-09.38.40:332][207]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.04.29-09.38.40:332][207]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.04.29-09.38.40:332][207]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.04.29-09.38.40:332][207]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.04.29-09.38.40:332][207]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.04.29-09.38.40:332][207]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.04.29-09.38.40:334][207]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.04.29-09.38.40:348][207]LogAudioMixer: Display: Using Audio Hardware Device PL2492Q (NVIDIA High Definition Audio)
+[2026.04.29-09.38.40:348][207]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.04.29-09.38.40:348][207]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.04.29-09.38.40:348][207]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.04.29-09.38.40:348][207]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=6
+[2026.04.29-09.38.40:348][207]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=6
+[2026.04.29-09.38.40:351][207]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=6
+[2026.04.29-09.38.40:351][207]LogInit: FAudioDevice initialized with ID 6.
+[2026.04.29-09.38.40:351][207]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=6
+[2026.04.29-09.38.40:351][207]LogAudio: Display: Audio Device (ID: 6) registered with world 'L_StartingHouse'.
+[2026.04.29-09.38.40:351][207]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 6
+[2026.04.29-09.38.40:354][207]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.04.29-09.38.40:355][207]LogWorld: Bringing World /Game/ThirdPerson/UEDPIE_0_L_StartingHouse.L_StartingHouse up for play (max tick rate 0) at 2026.04.29-10.38.40
+[2026.04.29-09.38.40:355][207]LogWorld: Bringing up level for play took: 0.000926
+[2026.04.29-09.38.40:357][207]LogOnline: OSS: Created online subsystem instance for: :Context_36
+[2026.04.29-09.38.40:359][207]PIE: Server logged in
+[2026.04.29-09.38.40:361][207]PIE: Play in editor total start time 0.057 seconds.
+[2026.04.29-09.38.40:376][208]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.04.29-09.38.43:612][304]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.04.29-09.38.43:612][304]LogWorld: BeginTearingDown for /Game/ThirdPerson/UEDPIE_0_L_StartingHouse
+[2026.04.29-09.38.43:612][304]LogWorld: UWorld::CleanupWorld for L_StartingHouse, bSessionEnded=true, bCleanupResources=true
+[2026.04.29-09.38.43:612][304]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.38.43:613][304]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.04.29-09.38.43:615][304]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.38.43:635][304]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.04.29-09.38.43:635][304]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 6
+[2026.04.29-09.38.43:636][304]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=6, StreamState=4
+[2026.04.29-09.38.43:637][304]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=6, StreamState=2
+[2026.04.29-09.38.43:640][304]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.04.29-09.38.43:641][304]LogUObjectHash: Compacting FUObjectHashTables data took   0.73ms
+[2026.04.29-09.38.43:757][307]LogPlayLevel: Display: Destroying online subsystem :Context_36
+[2026.04.29-09.38.45:526][360]LogSlateStyle: Warning: Missing Resource from 'CoreStyle' Style: 'Unable to find Color 'DefaultForeground'.'
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: ================================================
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Total job queries 529, among them cache hits 106 (20.04%), DDC hits 291 (55.01%), Duplicates 86 (16.26%)
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Tracking 337 distinct input hashes that result in 213 distinct outputs (63.20%)
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: RAM used: 1.84 MiB of 6.40 GiB budget. Usage: 0.03%
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Shaders Compiled: 46
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Jobs assigned 46, completed 46 (100%)
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Average time worker was idle: 528.83 s
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Time job spent in pending queue: average 0.06 s, longest 0.12 s
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Job execution time: average 0.81 s, max 2.11 s
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Job life time (pending + execution): average 0.88 s, max 2.15
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Shader code size: total 478.742 KiB, numShaders 46, average 10.407 KiB, min 4.027 KiB, max 20.277 KiB
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 7.82 s
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  0.16%
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Jobs were issued in 46 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Average processing rate: 5.89 jobs/sec
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Total thread time: 21.277 s
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Total thread preprocess time: 6.294 s
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Percentage time preprocessing: 29.58%
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Effective parallelization: 2.72 (times faster than compiling all shaders on one thread). Compare with number of workers: 16 - 0.170144
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy (compiled    4 times, average 1.16 sec, max 1.19 sec, min 1.13 sec)
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    4 times, average 0.95 sec, max 1.11 sec, min 0.83 sec)
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display:                              FRayTracingDecalMaterialCHS_AHS (compiled    1 times, average 0.75 sec, max 0.75 sec, min 0.75 sec)
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled    2 times, average 0.71 sec, max 0.72 sec, min 0.70 sec)
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled    6 times, average 0.60 sec, max 0.69 sec, min 0.42 sec)
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy - 21.77% of total time (compiled    4 times, average 1.16 sec, max 1.19 sec, min 1.13 sec)
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display:                                                 FLumenCardCS - 17.79% of total time (compiled    4 times, average 0.95 sec, max 1.11 sec, min 0.83 sec)
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 16.86% of total time (compiled    6 times, average 0.60 sec, max 0.69 sec, min 0.42 sec)
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 11.78% of total time (compiled   10 times, average 0.25 sec, max 0.37 sec, min 0.21 sec)
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display:                                             FDebugViewModePS - 6.67% of total time (compiled    2 times, average 0.71 sec, max 0.72 sec, min 0.70 sec)
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: === Material stats ===
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Materials Translated:    158
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Material Total Translate Time: 0.11 s
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Material Translation Only: 0.03 s (28%)
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (1%)
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: Material Cache Hits: 19 (12%)
+[2026.04.29-09.38.47:587][421]LogShaderCompilers: Display: ================================================
+[2026.04.29-09.38.48:877][458]LogUObjectHash: Compacting FUObjectHashTables data took   0.77ms
+[2026.04.29-09.38.50:537][506]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.04.29-09.38.50:541][506]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.04.29-09.38.50:541][506]LogPlayLevel: Creating play world package: /Game/ThirdPerson/UEDPIE_0_L_StartingHouse
+[2026.04.29-09.38.50:543][506]LogPlayLevel: PIE: StaticDuplicateObject took: (0.001850s)
+[2026.04.29-09.38.50:543][506]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/L_StartingHouse.L_StartingHouse to /Game/ThirdPerson/UEDPIE_0_L_StartingHouse.L_StartingHouse (0.001876s)
+[2026.04.29-09.38.50:562][506]LogUObjectHash: Compacting FUObjectHashTables data took   0.73ms
+[2026.04.29-09.38.50:564][506]LogChaosDD: Creating Chaos Debug Draw Scene for world L_StartingHouse
+[2026.04.29-09.38.50:566][506]LogPlayLevel: PIE: World Init took: (0.001318s)
+[2026.04.29-09.38.50:566][506]LogAudio: Display: Creating Audio Device:                 Id: 7, Scope: Unique, Realtime: True
+[2026.04.29-09.38.50:566][506]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.04.29-09.38.50:566][506]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.04.29-09.38.50:566][506]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.04.29-09.38.50:566][506]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.04.29-09.38.50:566][506]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.04.29-09.38.50:566][506]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.04.29-09.38.50:566][506]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.04.29-09.38.50:566][506]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.04.29-09.38.50:566][506]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.04.29-09.38.50:566][506]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.04.29-09.38.50:566][506]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.04.29-09.38.50:568][506]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.04.29-09.38.50:581][506]LogAudioMixer: Display: Using Audio Hardware Device PL2492Q (NVIDIA High Definition Audio)
+[2026.04.29-09.38.50:581][506]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.04.29-09.38.50:581][506]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.04.29-09.38.50:581][506]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.04.29-09.38.50:581][506]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=7
+[2026.04.29-09.38.50:581][506]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=7
+[2026.04.29-09.38.50:583][506]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=7
+[2026.04.29-09.38.50:583][506]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=7
+[2026.04.29-09.38.50:583][506]LogInit: FAudioDevice initialized with ID 7.
+[2026.04.29-09.38.50:583][506]LogAudio: Display: Audio Device (ID: 7) registered with world 'L_StartingHouse'.
+[2026.04.29-09.38.50:583][506]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 7
+[2026.04.29-09.38.50:586][506]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.04.29-09.38.50:587][506]LogWorld: Bringing World /Game/ThirdPerson/UEDPIE_0_L_StartingHouse.L_StartingHouse up for play (max tick rate 0) at 2026.04.29-10.38.50
+[2026.04.29-09.38.50:587][506]LogWorld: Bringing up level for play took: 0.000854
+[2026.04.29-09.38.50:589][506]LogOnline: OSS: Created online subsystem instance for: :Context_37
+[2026.04.29-09.38.50:592][506]PIE: Server logged in
+[2026.04.29-09.38.50:593][506]PIE: Play in editor total start time 0.053 seconds.
+[2026.04.29-09.38.50:609][507]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.04.29-09.39.00:276][797]LogLongPackageNames: Warning: Can't Find URL: None: . Invalidating and reverting to Default URL.
+[2026.04.29-09.39.00:308][798]LogLongPackageNames: Warning: Can't Find URL: None: . Invalidating and reverting to Default URL.
+[2026.04.29-09.39.00:308][798]LogGlobalStatus: UEngine::Browse Started Browse: "/Game/ThirdPerson/Lvl_ThirdPerson"
+[2026.04.29-09.39.00:308][798]LogNet: Browse: /Game/ThirdPerson/Lvl_ThirdPerson
+[2026.04.29-09.39.00:308][798]LogGlobalStatus: Warning: UEngine::BroadcastTravelFailure Travel failed, type: ETravelFailure::InvalidURL, reason: "Invalid URL: /Game/ThirdPerson/Lvl_ThirdPerson"
+[2026.04.29-09.39.00:308][798]LogNet: Warning: Travel Failure: [InvalidURL]: Invalid URL: /Game/ThirdPerson/Lvl_ThirdPerson
+[2026.04.29-09.39.00:308][798]LogNet: TravelFailure: InvalidURL, Reason for Failure: 'Invalid URL: /Game/ThirdPerson/Lvl_ThirdPerson'
+[2026.04.29-09.39.00:308][798]LogGlobalStatus: Warning: UEngine::BroadcastTravelFailure Travel failed, type: ETravelFailure::ClientTravelFailure, reason: "Invalid URL: /Game/ThirdPerson/Lvl_ThirdPerson"
+[2026.04.29-09.39.00:308][798]LogNet: Warning: Travel Failure: [ClientTravelFailure]: Invalid URL: /Game/ThirdPerson/Lvl_ThirdPerson
+[2026.04.29-09.39.00:308][798]LogNet: TravelFailure: ClientTravelFailure, Reason for Failure: 'Invalid URL: /Game/ThirdPerson/Lvl_ThirdPerson'
+[2026.04.29-09.39.00:341][799]LogGlobalStatus: UEngine::Browse Started Browse: "/Game/ThirdPerson/Lvl_ThirdPerson?closed"
+[2026.04.29-09.39.00:341][799]LogNet: Browse: /Game/ThirdPerson/Lvl_ThirdPerson?closed
+[2026.04.29-09.39.00:341][799]LogNet: Connection failed; returning to Entry
+[2026.04.29-09.39.00:341][799]LogLoad: LoadMap: /Game/ThirdPerson/Lvl_ThirdPerson?closed
+[2026.04.29-09.39.00:341][799]LogWorld: BeginTearingDown for /Game/ThirdPerson/UEDPIE_0_L_StartingHouse
+[2026.04.29-09.39.00:341][799]LogWorld: UWorld::CleanupWorld for L_StartingHouse, bSessionEnded=true, bCleanupResources=true
+[2026.04.29-09.39.00:342][799]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.39.00:358][799]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.04.29-09.39.00:359][799]LogUObjectHash: Compacting FUObjectHashTables data took   0.83ms
+[2026.04.29-09.39.00:363][799]LogStreaming: Display: FlushAsyncLoading(722): 1 QueuedPackages, 0 AsyncPackages
+[2026.04.29-09.39.00:385][799]LogAudio: Display: Audio Device (ID: 7) registered with world 'Lvl_ThirdPerson'.
+[2026.04.29-09.39.00:385][799]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_ThirdPerson
+[2026.04.29-09.39.00:386][799]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_ThirdPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.04.29-09.39.00:386][799]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.04.29-09.39.00:386][799]LogWorldPartition: UWorldPartition::Initialize : World = /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 1, IsCooking = 0
+[2026.04.29-09.39.00:386][799]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.04.29-09.39.00:387][799]LogWorldPartition: Display: GenerateStreaming for 'Lvl_ThirdPerson' started...
+[2026.04.29-09.39.00:664][799]LogWorldPartition: Display: GenerateStreaming for 'Lvl_ThirdPerson' took 276.974 ms (total: 541.532 ms)
+[2026.04.29-09.39.00:668][799]LogWorldPartition: Display: WorldPartition initialize took 282.919 ms (total: 687.730 ms)
+[2026.04.29-09.39.00:669][799]LogPlayLevel: PIE: World Init took: (0.284364s)
+[2026.04.29-09.39.00:669][799]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.04.29-09.39.00:689][799]LogWorld: Bringing World /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson up for play (max tick rate 0) at 2026.04.29-10.39.00
+[2026.04.29-09.39.00:689][799]LogWorld: Bringing up level for play took: 0.010125
+[2026.04.29-09.39.00:692][799]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.00:692][799]LogLoad: Took 0.351154 seconds to LoadMap(/Game/ThirdPerson/Lvl_ThirdPerson)
+[2026.04.29-09.39.00:692][799]LogGlobalStatus: UEngine::LoadMap Load map complete /Game/ThirdPerson/Lvl_ThirdPerson
+[2026.04.29-09.39.00:709][799]LogUObjectHash: Compacting FUObjectHashTables data took   0.70ms
+[2026.04.29-09.39.00:730][799]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.04.29-09.39.00:859][802]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.00:997][805]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.01:091][808]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.01:191][811]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.01:291][814]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.01:391][817]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.01:491][820]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.01:591][823]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.01:691][826]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.01:792][829]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.01:891][832]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.01:991][835]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.02:091][838]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.02:191][841]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.02:291][844]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.02:391][847]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.02:491][850]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.02:591][853]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.02:691][856]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.02:791][859]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.02:891][862]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.02:991][865]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.03:091][868]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.03:191][871]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.03:291][874]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.03:391][877]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.03:491][880]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.03:591][883]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.03:691][886]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.03:791][889]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.03:891][892]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.03:991][895]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.04:091][898]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.04:191][901]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.04:291][904]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.04:391][907]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.04:491][910]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.04:592][913]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.04:691][916]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.04:791][919]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.04:891][922]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.04:991][925]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.05:092][928]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.05:191][931]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.05:290][934]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.05:391][937]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.05:491][940]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.05:591][943]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.05:691][946]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.05:790][949]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.05:891][952]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.05:991][955]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.06:089][958]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.06:191][961]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.06:291][964]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.06:391][967]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.06:491][970]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.06:591][973]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.06:691][976]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.06:791][979]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.06:891][982]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.06:991][985]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.07:091][988]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.07:191][991]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.07:291][994]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.07:391][997]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.07:491][  0]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.07:591][  3]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.07:691][  6]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.07:791][  9]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.07:891][ 12]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.07:991][ 15]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.08:091][ 18]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.08:191][ 21]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.08:291][ 24]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.08:391][ 27]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.08:491][ 30]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.08:591][ 33]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.08:691][ 36]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.08:791][ 39]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.08:891][ 42]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.08:991][ 45]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.09:091][ 48]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.09:191][ 51]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.09:291][ 54]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.09:391][ 57]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.09:491][ 60]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.09:591][ 63]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.09:691][ 66]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.09:791][ 69]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.09:890][ 72]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.09:991][ 75]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.10:091][ 78]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.10:191][ 81]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.10:291][ 84]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.10:391][ 87]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.10:492][ 90]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.10:591][ 93]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.10:691][ 96]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.10:791][ 99]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.10:891][102]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.10:991][105]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.11:091][108]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.11:191][111]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.11:291][114]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.11:391][117]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.11:491][120]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.11:590][123]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.11:691][126]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.11:792][129]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.11:891][132]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.11:990][135]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.12:091][138]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.12:191][141]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.12:291][144]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.12:391][147]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.12:491][150]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.12:591][153]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.12:691][156]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.12:791][159]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.12:890][162]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.12:991][165]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.13:091][168]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.13:190][171]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.13:290][174]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.13:391][177]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.13:491][180]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.13:591][183]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.13:691][186]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.13:791][189]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.13:891][192]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.13:991][195]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.14:091][198]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.14:191][201]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.14:291][204]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.14:391][207]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.14:491][210]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.14:591][213]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.14:691][216]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.14:791][219]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.14:891][222]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.14:991][225]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.15:091][228]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.15:191][231]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.15:291][234]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.15:391][237]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.15:491][240]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.15:591][243]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.15:691][246]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.15:790][249]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.15:890][252]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.15:990][255]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.16:091][258]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.16:191][261]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.16:291][264]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.16:390][267]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.16:491][270]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.16:590][273]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.16:691][276]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.16:791][279]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.16:891][282]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.16:991][285]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.17:091][288]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.17:191][291]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.17:290][294]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.17:391][297]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.17:491][300]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.17:590][303]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.17:690][306]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.17:791][309]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.17:891][312]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.17:990][315]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.18:091][318]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.18:191][321]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.18:291][324]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.18:391][327]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.18:491][330]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.18:591][333]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.18:691][336]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.18:791][339]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.18:891][342]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.18:991][345]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.19:091][348]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.19:191][351]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.19:291][354]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.19:391][357]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.19:491][360]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.19:591][363]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.19:691][366]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.19:791][369]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.19:891][372]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.19:991][375]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.20:091][378]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.20:191][381]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.20:291][384]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.20:391][387]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.20:491][390]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.20:591][393]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.20:691][396]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.20:791][399]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.20:891][402]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.20:991][405]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.21:090][408]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.21:190][411]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.21:291][414]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.21:391][417]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.21:491][420]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.21:591][423]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.21:691][426]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.21:791][429]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.21:891][432]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.21:991][435]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.22:091][438]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.22:191][441]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.22:290][444]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.22:390][447]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.22:491][450]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.22:590][453]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.22:690][456]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.22:790][459]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.22:891][462]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.22:991][465]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.23:090][468]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.23:191][471]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.23:291][474]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.23:391][477]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.23:491][480]LogBlueprintUserMessages: [STT_Wander_C] Hello
+[2026.04.29-09.39.23:592][482]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.04.29-09.39.23:592][482]LogWorld: BeginTearingDown for /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson
+[2026.04.29-09.39.23:592][482]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.04.29-09.39.23:593][482]LogWorld: UWorld::CleanupWorld for Lvl_ThirdPerson, bSessionEnded=true, bCleanupResources=true
+[2026.04.29-09.39.23:594][482]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.39.23:594][482]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ThirdPerson/UEDPIE_0_Lvl_ThirdPerson.Lvl_ThirdPerson
+[2026.04.29-09.39.23:596][482]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.04.29-09.39.23:600][482]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.04.29-09.39.23:620][482]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.04.29-09.39.23:620][482]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 7
+[2026.04.29-09.39.23:620][482]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=7, StreamState=4
+[2026.04.29-09.39.23:622][482]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=7, StreamState=2
+[2026.04.29-09.39.23:629][482]LogUObjectHash: Compacting FUObjectHashTables data took   0.79ms
+[2026.04.29-09.39.23:770][485]LogPlayLevel: Display: Destroying online subsystem :Context_37
+[2026.04.29-09.39.26:302][561]Cmd: CAMERA ALIGN ACTIVEVIEWPORTONLY
+[2026.04.29-09.39.31:285][709]LogUObjectHash: Compacting FUObjectHashTables data took   0.65ms
+[2026.04.29-09.39.31:288][709]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.04.29-09.39.31:339][709]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/ThirdPerson/L_StartingHouse" FILE="../../../../../../Unreal/Unreal_Project/Content/ThirdPerson/L_StartingHouse.umap" SILENT=true AUTOSAVING=false KEEPDIRTY=false
+[2026.04.29-09.39.31:363][709]LogUObjectHash: Compacting FUObjectHashTables data took   0.36ms
+[2026.04.29-09.39.31:375][709]LogSavePackage: Moving output files for package: /Game/ThirdPerson/L_StartingHouse
+[2026.04.29-09.39.31:375][709]LogSavePackage: Moving '../../../../../../Unreal/Unreal_Project/Saved/L_StartingHouse6AAB79894A54576381C4C2906C6118EA.tmp' to '../../../../../../Unreal/Unreal_Project/Content/ThirdPerson/L_StartingHouse.umap'
+[2026.04.29-09.39.31:380][709]LogFileHelpers: Saving map 'L_StartingHouse' took 0.047
+[2026.04.29-09.39.31:380][709]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter] ([2] browsable assets)...
+[2026.04.29-09.39.31:386][709]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.BP_ThirdPersonCharacter]
+[2026.04.29-09.39.31:386][709]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter]
+[2026.04.29-09.39.31:386][709]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter" FILE="../../../../../../Unreal/Unreal_Project/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset" SILENT=true
+[2026.04.29-09.39.31:403][709]LogSavePackage: Moving output files for package: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter
+[2026.04.29-09.39.31:404][709]LogSavePackage: Moving '../../../../../../Unreal/Unreal_Project/Saved/BP_ThirdPersonCharacter5600878E48189DC7D750A7B4C8D79709.tmp' to '../../../../../../Unreal/Unreal_Project/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset'
+[2026.04.29-09.39.31:405][709]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Models/M_CloudPath] ([1] browsable assets)...
+[2026.04.29-09.39.31:405][709]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/M_CloudPath]
+[2026.04.29-09.39.31:405][709]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Models/M_CloudPath" FILE="../../../../../../Unreal/Unreal_Project/Content/Models/M_CloudPath.uasset" SILENT=true
+[2026.04.29-09.39.31:410][709]LogSavePackage: Moving output files for package: /Game/Models/M_CloudPath
+[2026.04.29-09.39.31:410][709]LogSavePackage: Moving '../../../../../../Unreal/Unreal_Project/Saved/M_CloudPath7A58A0D9440CEE335013E0851075E5A4.tmp' to '../../../../../../Unreal/Unreal_Project/Content/Models/M_CloudPath.uasset'
+[2026.04.29-09.39.31:411][709]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Models/fountain/castle_rim_for_fountain] ([1] browsable assets)...
+[2026.04.29-09.39.31:417][709]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Models/fountain/castle_rim_for_fountain.castle_rim_for_fountain]
+[2026.04.29-09.39.31:417][709]OBJ SavePackage: Finished generating thumbnails for package [/Game/Models/fountain/castle_rim_for_fountain]
+[2026.04.29-09.39.31:417][709]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Models/fountain/castle_rim_for_fountain" FILE="../../../../../../Unreal/Unreal_Project/Content/Models/fountain/castle_rim_for_fountain.uasset" SILENT=true
+[2026.04.29-09.39.31:425][709]LogSavePackage: Moving output files for package: /Game/Models/fountain/castle_rim_for_fountain
+[2026.04.29-09.39.31:426][709]LogSavePackage: Moving '../../../../../../Unreal/Unreal_Project/Saved/castle_rim_for_fountainE1F268A74478DA7A44891BB441D10157.tmp' to '../../../../../../Unreal/Unreal_Project/Content/Models/fountain/castle_rim_for_fountain.uasset'
+[2026.04.29-09.39.31:426][709]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Characters/character_walk2_PhysicsAsset] ([1] browsable assets)...
+[2026.04.29-09.39.31:431][709]OBJ SavePackage:     Rendered thumbnail for [PhysicsAsset /Game/Characters/character_walk2_PhysicsAsset.character_walk2_PhysicsAsset]
+[2026.04.29-09.39.31:431][709]OBJ SavePackage: Finished generating thumbnails for package [/Game/Characters/character_walk2_PhysicsAsset]
+[2026.04.29-09.39.31:431][709]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Characters/character_walk2_PhysicsAsset" FILE="../../../../../../Unreal/Unreal_Project/Content/Characters/character_walk2_PhysicsAsset.uasset" SILENT=true
+[2026.04.29-09.39.31:437][709]LogSavePackage: Moving output files for package: /Game/Characters/character_walk2_PhysicsAsset
+[2026.04.29-09.39.31:437][709]LogSavePackage: Moving '../../../../../../Unreal/Unreal_Project/Saved/character_walk2_PhysicsAssetC5400AB24A6922B9CB417385C7ACC735.tmp' to '../../../../../../Unreal/Unreal_Project/Content/Characters/character_walk2_PhysicsAsset.uasset'
+[2026.04.29-09.39.31:449][709]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Characters/character_walk2_Skeleton] ([1] browsable assets)...
+[2026.04.29-09.39.31:456][709]OBJ SavePackage:     Rendered thumbnail for [Skeleton /Game/Characters/character_walk2_Skeleton.character_walk2_Skeleton]
+[2026.04.29-09.39.31:456][709]OBJ SavePackage: Finished generating thumbnails for package [/Game/Characters/character_walk2_Skeleton]
+[2026.04.29-09.39.31:456][709]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Characters/character_walk2_Skeleton" FILE="../../../../../../Unreal/Unreal_Project/Content/Characters/character_walk2_Skeleton.uasset" SILENT=true
+[2026.04.29-09.39.31:462][709]LogSavePackage: Moving output files for package: /Game/Characters/character_walk2_Skeleton
+[2026.04.29-09.39.31:462][709]LogSavePackage: Moving '../../../../../../Unreal/Unreal_Project/Saved/character_walk2_SkeletonFC83FE5A464E685843B992A4C0229E2C.tmp' to '../../../../../../Unreal/Unreal_Project/Content/Characters/character_walk2_Skeleton.uasset'
+[2026.04.29-09.39.31:473][709]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Characters/character_walk2] ([1] browsable assets)...
+[2026.04.29-09.39.31:479][709]OBJ SavePackage:     Rendered thumbnail for [SkeletalMesh /Game/Characters/character_walk2.character_walk2]
+[2026.04.29-09.39.31:479][709]OBJ SavePackage: Finished generating thumbnails for package [/Game/Characters/character_walk2]
+[2026.04.29-09.39.31:479][709]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Characters/character_walk2" FILE="../../../../../../Unreal/Unreal_Project/Content/Characters/character_walk2.uasset" SILENT=true
+[2026.04.29-09.39.31:488][709]LogSavePackage: Moving output files for package: /Game/Characters/character_walk2
+[2026.04.29-09.39.31:488][709]LogSavePackage: Moving '../../../../../../Unreal/Unreal_Project/Saved/character_walk20A25EFD9422B46652BB7269D3EB0B333.tmp' to '../../../../../../Unreal/Unreal_Project/Content/Characters/character_walk2.uasset'
+[2026.04.29-09.39.31:498][709]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Characters/character_walk2_Anim] ([1] browsable assets)...
+[2026.04.29-09.39.31:498][709]OBJ SavePackage: Finished generating thumbnails for package [/Game/Characters/character_walk2_Anim]
+[2026.04.29-09.39.31:498][709]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Characters/character_walk2_Anim" FILE="../../../../../../Unreal/Unreal_Project/Content/Characters/character_walk2_Anim.uasset" SILENT=true
+[2026.04.29-09.39.31:504][709]LogSavePackage: Moving output files for package: /Game/Characters/character_walk2_Anim
+[2026.04.29-09.39.31:504][709]LogSavePackage: Moving '../../../../../../Unreal/Unreal_Project/Saved/character_walk2_AnimE224318D49E0F18F5CF979ADCE498CB0.tmp' to '../../../../../../Unreal/Unreal_Project/Content/Characters/character_walk2_Anim.uasset'
+[2026.04.29-09.39.31:505][709]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/Characters/BP_Anim] ([2] browsable assets)...
+[2026.04.29-09.39.31:511][709]OBJ SavePackage:     Rendered thumbnail for [AnimBlueprint /Game/Characters/BP_Anim.BP_Anim]
+[2026.04.29-09.39.31:511][709]OBJ SavePackage: Finished generating thumbnails for package [/Game/Characters/BP_Anim]
+[2026.04.29-09.39.31:511][709]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Characters/BP_Anim" FILE="../../../../../../Unreal/Unreal_Project/Content/Characters/BP_Anim.uasset" SILENT=true
+[2026.04.29-09.39.31:522][709]LogSavePackage: Moving output files for package: /Game/Characters/BP_Anim
+[2026.04.29-09.39.31:522][709]LogSavePackage: Moving '../../../../../../Unreal/Unreal_Project/Saved/BP_Anim63AD865743D470D8EA112D81C509D943.tmp' to '../../../../../../Unreal/Unreal_Project/Content/Characters/BP_Anim.uasset'
+[2026.04.29-09.39.31:542][709]LogFileHelpers: InternalPromptForCheckoutAndSave took 254.448 ms (total: 608.383 ms)
+[2026.04.29-09.39.31:584][709]LogContentValidation: Display: Starting to validate 9 assets
+[2026.04.29-09.39.31:584][709]LogContentValidation: Enabled validators:
+[2026.04.29-09.39.31:584][709]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.04.29-09.39.31:584][709]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.04.29-09.39.31:584][709]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.04.29-09.39.31:584][709]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.04.29-09.39.31:584][709]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.04.29-09.39.31:584][709]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.04.29-09.39.31:584][709]AssetCheck: /Game/ThirdPerson/L_StartingHouse Validating asset
+[2026.04.29-09.39.31:584][709]AssetCheck: /Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter Validating asset
+[2026.04.29-09.39.31:584][709]AssetCheck: /Game/Models/M_CloudPath Validating asset
+[2026.04.29-09.39.31:584][709]AssetCheck: /Game/Models/fountain/castle_rim_for_fountain Validating asset
+[2026.04.29-09.39.31:584][709]AssetCheck: /Game/Characters/character_walk2_PhysicsAsset Validating asset
+[2026.04.29-09.39.31:584][709]AssetCheck: /Game/Characters/character_walk2_Skeleton Validating asset
+[2026.04.29-09.39.31:584][709]AssetCheck: /Game/Characters/character_walk2 Validating asset
+[2026.04.29-09.39.31:585][709]AssetCheck: /Game/Characters/character_walk2_Anim Validating asset
+[2026.04.29-09.39.31:585][709]AssetCheck: /Game/Characters/BP_Anim Validating asset
+[2026.04.29-09.39.31:604][709]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Unreal/Unreal_Project/Saved/SourceControl/UncontrolledChangelists.json
